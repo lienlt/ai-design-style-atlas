@@ -1,0 +1,2991 @@
+{
+  "styles": [
+    {
+      "key": "web/01-editorial-brutalism",
+      "id": "01",
+      "group": "web",
+      "name": "媒体级粗野主义 Editorial Brutalism（巨号Helvetica压小正文）",
+      "mood": "Táo bạo",
+      "path": "assets/style-specimens/web/01-editorial-brutalism.jpg",
+      "html": "assets/style-specimens/web/01-editorial-brutalism.html",
+      "imageSha": "804c81c21b59bce6996dfd87f0512f3f3717bcc2",
+      "htmlSha": "f0d39c0616c76974d2829bd0d868b9f85cae0faa",
+      "en": "Editorial Brutalism",
+      "vi": "Thô mộc kiểu báo chí",
+      "recognition": "Chữ không chân khổ lớn, tương phản đen trắng",
+      "layout": "Tiêu đề thật lớn trên lưới chia bằng đường kẻ, chú thích nhỏ",
+      "tradeoff": "Dễ tạo cảm giác áp đảo khi thương hiệu cần mềm mại",
+      "jobs": [
+        1,
+        2,
+        6
+      ],
+      "colors": [
+        "#fff",
+        "#000",
+        "#ff433d",
+        "#00a33e",
+        "#0000ee"
+      ],
+      "condition": "",
+      "fonts": [
+        "Inter",
+        "Noto Sans SC",
+        "Geist Mono"
+      ]
+    },
+    {
+      "key": "web/02-neo-brutalism",
+      "id": "02",
+      "group": "web",
+      "name": "新粗野主义撞色信息流 Neo-Brutalism（粗黑描边卡片+高饱和撞色）",
+      "mood": "Táo bạo",
+      "path": "assets/style-specimens/web/02-neo-brutalism.jpg",
+      "html": "assets/style-specimens/web/02-neo-brutalism.html",
+      "imageSha": "2ed2614124e1f5e1a742cff27d63a3448c3ac357",
+      "htmlSha": "54207210203946c8f889db3e405a71197862c09a",
+      "en": "Neo-Brutalism",
+      "vi": "Thô mộc đương đại",
+      "recognition": "Chữ hình học đi cùng nét đen dày và màu bão hòa",
+      "layout": "Xếp thẻ viền đậm, dùng bóng đổ cứng để phân lớp",
+      "tradeoff": "Tốn độ nổi bật của nội dung nếu mọi thẻ đều có màu mạnh",
+      "jobs": [
+        1,
+        2,
+        7
+      ],
+      "colors": [
+        "#08080d",
+        "#fff",
+        "#f8e000",
+        "#e1306c",
+        "#5200ff",
+        "#6a2bff"
+      ],
+      "condition": "",
+      "fonts": [
+        "Space Grotesk",
+        "Fraunces",
+        "Noto Sans SC",
+        "Noto Serif SC"
+      ]
+    },
+    {
+      "key": "web/03-memphis-maximalism",
+      "id": "03",
+      "group": "web",
+      "name": "孟菲斯复古拼贴最大化 Memphis Maximalism（撞色块+错位叠放+复古字体）",
+      "mood": "Táo bạo",
+      "path": "assets/style-specimens/web/03-memphis-maximalism.jpg",
+      "html": "assets/style-specimens/web/03-memphis-maximalism.html",
+      "imageSha": "fe79a22114cfd8c257faf60fb1d9f9f954b7babc",
+      "htmlSha": "896d3ac0c291e07291a21950d2fd7779170e868c",
+      "en": "Memphis Maximalism",
+      "vi": "Ghép lớp Memphis tối đa",
+      "recognition": "Chữ trưng bày hoài cổ và hình học lệch trục",
+      "layout": "Chồng mảng màu theo cụm; giữ vùng chữ sạch",
+      "tradeoff": "Dễ rối khi có nhiều nội dung bắt buộc hoặc quy chuẩn chặt",
+      "jobs": [
+        1,
+        2,
+        7
+      ],
+      "colors": [
+        "#ebddbf",
+        "#1b1b1b",
+        "#c8382b",
+        "#e9a800",
+        "#1f3fa8",
+        "#6b3fa0"
+      ],
+      "condition": "",
+      "fonts": [
+        "DM Serif Display",
+        "Bungee",
+        "Space Mono",
+        "Noto Serif SC",
+        "Noto Sans SC"
+      ]
+    },
+    {
+      "key": "web/04-friendly-candy",
+      "id": "04",
+      "group": "web",
+      "name": "糖果色凸起立体按钮游戏化 Friendly Geometric Candy",
+      "mood": "Táo bạo",
+      "path": "assets/style-specimens/web/04-friendly-candy.jpg",
+      "html": "assets/style-specimens/web/04-friendly-candy.html",
+      "imageSha": "2bec8a3df9512c176ee9d9c10162807f20d32279",
+      "htmlSha": "f0a86999f1bc2b61d7ad5ef547c9624686f31fb8",
+      "en": "Friendly Geometric Candy",
+      "vi": "Hình học màu kẹo",
+      "recognition": "Kiểu chữ đậm, tròn và nút nổi",
+      "layout": "Ô lớn bo tròn, chia tiến độ thành bước dễ nhìn",
+      "tradeoff": "Hạn chế với thông điệp nghiêm trang hay khủng hoảng",
+      "jobs": [
+        0,
+        2,
+        7
+      ],
+      "colors": [
+        "#fff",
+        "#3c3c3c",
+        "#e5e5e5",
+        "#58cc02",
+        "#58a700",
+        "#1cb0f6"
+      ],
+      "condition": "",
+      "fonts": [
+        "Nunito",
+        "Baloo 2",
+        "ZCOOL KuaiLe",
+        "Noto Sans SC"
+      ]
+    },
+    {
+      "key": "web/05-pure-css-art",
+      "id": "05",
+      "group": "web",
+      "name": "纯CSS几何插画+响应式变形彩蛋 Pure-CSS Art",
+      "mood": "Táo bạo",
+      "path": "assets/style-specimens/web/05-pure-css-art.jpg",
+      "html": "assets/style-specimens/web/05-pure-css-art.html",
+      "imageSha": "464ef4b5341aae53fc8d583befe0b297d263f998",
+      "htmlSha": "1c48a978508094493b35032ca975aaa83f4a1c7c",
+      "en": "Pure-CSS Art",
+      "vi": "Minh họa hình học bằng CSS",
+      "recognition": "Chữ hình học đậm và hình vẽ từ khối cơ bản",
+      "layout": "Để ảnh hình học làm điểm nhìn; sắp lại hình ở từng cỡ màn hình",
+      "tradeoff": "Cần công dựng riêng nếu hình phải ăn khớp ở nhiều điểm gãy",
+      "jobs": [
+        1,
+        2,
+        7
+      ],
+      "colors": [
+        "#fff3d6",
+        "#14213d",
+        "#ffc93c",
+        "#2ec4b6",
+        "#ff5d5d",
+        "#fff"
+      ],
+      "condition": "",
+      "fonts": [
+        "Rubik",
+        "Archivo",
+        "Noto Sans SC"
+      ]
+    },
+    {
+      "key": "web/06-bold-big-type",
+      "id": "06",
+      "group": "web",
+      "name": "巨型字黑白高对比时装大字报 Bold Big-Type Editorial",
+      "mood": "Táo bạo",
+      "path": "assets/style-specimens/web/06-bold-big-type.jpg",
+      "html": "assets/style-specimens/web/06-bold-big-type.html",
+      "imageSha": "a6094a0041069597c65d94908f9b130d21ab4775",
+      "htmlSha": "0bdd7d1712f6cf958c3c184f328216a9d7c7f2e3",
+      "en": "Bold Big-Type Editorial",
+      "vi": "Tạp chí chữ siêu lớn",
+      "recognition": "Chữ trưng bày cỡ lớn, tương phản với nền thoáng",
+      "layout": "Chia bề mặt thành nửa chữ, nửa ảnh hoặc khoảng trống",
+      "tradeoff": "Tiêu đề dài sẽ làm mất cân bằng chữ và ảnh",
+      "jobs": [
+        1,
+        2,
+        6
+      ],
+      "colors": [
+        "#fff",
+        "#000",
+        "#e8c4c0"
+      ],
+      "condition": "",
+      "fonts": [
+        "Anton",
+        "Archivo",
+        "Playfair Display",
+        "Noto Serif SC",
+        "Noto Sans SC"
+      ]
+    },
+    {
+      "key": "web/07-cosmic-retro-futurism",
+      "id": "07",
+      "group": "web",
+      "name": "复古未来太空图录 Cosmic Retro-Futurism",
+      "mood": "Táo bạo",
+      "path": "assets/style-specimens/web/07-cosmic-retro-futurism.jpg",
+      "html": "assets/style-specimens/web/07-cosmic-retro-futurism.html",
+      "imageSha": "9d58a35e48fa7ef1781321f5ba7ae0a92b5247b4",
+      "htmlSha": "7b7d9d6594a26c6398d7317592e119ae2e2d2a6b",
+      "en": "Cosmic Retro-Futurism",
+      "vi": "Tương lai hoài cổ vũ trụ",
+      "recognition": "Chữ có chân tương phản mạnh và nét quỹ đạo mảnh",
+      "layout": "Đặt đường quỹ đạo làm khung dẫn mắt, chừa lề rộng",
+      "tradeoff": "Hình ảnh thiên văn có thể lấn át thông tin sản phẩm",
+      "jobs": [
+        1,
+        2
+      ],
+      "colors": [
+        "#0a0a0a",
+        "#f0ead8",
+        "#2b4f91",
+        "#aab6cf"
+      ],
+      "condition": "",
+      "fonts": [
+        "Cormorant Garamond",
+        "Space Mono",
+        "Noto Serif SC"
+      ]
+    },
+    {
+      "key": "web/08-cinematic-sound-viz",
+      "id": "08",
+      "group": "web",
+      "name": "电影感声波可视化 Cinematic Sound-Viz Dark",
+      "mood": "Táo bạo",
+      "path": "assets/style-specimens/web/08-cinematic-sound-viz.jpg",
+      "html": "assets/style-specimens/web/08-cinematic-sound-viz.html",
+      "imageSha": "2c924fb89f43d9b5c0d3534148a9dfb2055c214d",
+      "htmlSha": "7bd1aabbd73a2c5128475f011763aa65a1c10e99",
+      "en": "Cinematic Sound-Viz Dark",
+      "vi": "Sóng âm điện ảnh nền tối",
+      "recognition": "Chữ không chân lớn cùng dải sóng trên nền đen",
+      "layout": "Gắn sóng âm với tiêu đề, giữ thông tin chính thành cụm riêng",
+      "tradeoff": "Nếu sóng biểu thị dữ liệu thì cần đo và ghi nguồn",
+      "jobs": [
+        1,
+        2
+      ],
+      "colors": [
+        "#000",
+        "#fff",
+        "#c9c9d6",
+        "#d8d8e6",
+        "#2a2a38",
+        "#0d0d16"
+      ],
+      "condition": "",
+      "fonts": [
+        "Sora",
+        "Inter",
+        "Noto Sans SC"
+      ]
+    },
+    {
+      "key": "web/09-pixel-side-scroller",
+      "id": "09",
+      "group": "web",
+      "name": "像素游戏横版叙事 Pixel-Game Side-Scroller",
+      "mood": "Táo bạo",
+      "path": "assets/style-specimens/web/09-pixel-side-scroller.jpg",
+      "html": "assets/style-specimens/web/09-pixel-side-scroller.html",
+      "imageSha": "5a3906439ab50f5ee78ac08b90ef5e2b68bc306c",
+      "htmlSha": "4c7fbe746acf7b9d5639ad4fe77083687a050405",
+      "en": "Pixel-Game Side-Scroller",
+      "vi": "Cuộn cảnh trò chơi pixel",
+      "recognition": "Chữ pixel ở nhãn, chữ rõ nét cho nội dung",
+      "layout": "Chia hành trình theo màn chơi, mỗi màn một bối cảnh",
+      "tradeoff": "Hạn chế trên luồng cần khách hoàn thành nhanh",
+      "jobs": [
+        1,
+        2,
+        7
+      ],
+      "colors": [
+        "#12101f",
+        "#fff",
+        "#ffe066",
+        "#e8743b",
+        "#3a3555",
+        "#000"
+      ],
+      "condition": "",
+      "fonts": [
+        "Press Start 2P",
+        "VT323",
+        "Noto Sans SC"
+      ]
+    },
+    {
+      "key": "web/10-bauhaus-geometric",
+      "id": "10",
+      "group": "web",
+      "name": "包豪斯几何标志+扁平插画系统 Bauhaus Geometric",
+      "mood": "Cân bằng",
+      "path": "assets/style-specimens/web/10-bauhaus-geometric.jpg",
+      "html": "assets/style-specimens/web/10-bauhaus-geometric.html",
+      "imageSha": "02c02ba10c3116ec32ec59ec9e9dbc7b153ba929",
+      "htmlSha": "ac22e4c8197dba046bd3c0d52450dfe5175fea76",
+      "en": "Bauhaus Geometric",
+      "vi": "Hình học Bauhaus",
+      "recognition": "Chữ không chân hình học đi với tròn, tam giác và vuông",
+      "layout": "Dùng đơn vị hình học lặp lại trên một lưới",
+      "tradeoff": "Ít phù hợp khi cần đưa chi tiết vật liệu thật lên trước",
+      "jobs": [
+        0,
+        1,
+        4
+      ],
+      "colors": [
+        "#f4f1ea",
+        "#111",
+        "#e63946",
+        "#ffb703",
+        "#0077b6",
+        "#444"
+      ],
+      "condition": "",
+      "fonts": [
+        "Poppins",
+        "Manrope",
+        "Noto Sans SC"
+      ]
+    },
+    {
+      "key": "web/11-dark-editorial",
+      "id": "11",
+      "group": "web",
+      "name": "暗色双色侧栏开发者作品集 Dark Editorial（深底+单荧光accent+等宽字）",
+      "mood": "Cân bằng",
+      "path": "assets/style-specimens/web/11-dark-editorial.jpg",
+      "html": "assets/style-specimens/web/11-dark-editorial.html",
+      "imageSha": "5f4e0536ae47511b47779dd5db3a30cb9348db69",
+      "htmlSha": "adf8b37014f63cbabbaf08d62973b29017b8dab7",
+      "en": "Dark Editorial",
+      "vi": "Biên tập nền tối",
+      "recognition": "Chữ không chân rõ, nhãn đơn sắc độ rộng cố định",
+      "layout": "Một cột điều hướng, một cột nội dung trên nền tối",
+      "tradeoff": "Chữ nhỏ xám nhạt cần kiểm tra tương phản",
+      "jobs": [
+        2,
+        5,
+        6
+      ],
+      "colors": [
+        "#0a192f",
+        "#112240",
+        "#8892b0",
+        "#a8b2d1",
+        "#ccd6f6",
+        "#64ffda"
+      ],
+      "condition": "",
+      "fonts": [
+        "Inter",
+        "JetBrains Mono",
+        "Noto Sans SC"
+      ]
+    },
+    {
+      "key": "web/12-warm-editorial",
+      "id": "12",
+      "group": "web",
+      "name": "暖色出版物 Warm Editorial（奶油纸底+赤陶橙+衬线无衬线混排）",
+      "mood": "Cân bằng",
+      "path": "assets/style-specimens/web/12-warm-editorial.jpg",
+      "html": "assets/style-specimens/web/12-warm-editorial.html",
+      "imageSha": "96a278c0691f94458fa803262f1d41d278cc74be",
+      "htmlSha": "d1796228bcf30d15eeff84a47ba54acbc0dafce8",
+      "en": "Warm Editorial",
+      "vi": "Biên tập ấm như sách",
+      "recognition": "Tiêu đề có chân, thân bài không chân trên nền giấy ấm",
+      "layout": "Luồng đọc một cột, khoảng dòng rộng và đường kẻ nhẹ",
+      "tradeoff": "Dễ thiếu điểm nhấn với chiến dịch cần tạo cao trào",
+      "jobs": [
+        0,
+        2,
+        6
+      ],
+      "colors": [
+        "#f5f0e8",
+        "#191919",
+        "#c4623f",
+        "#6b645a",
+        "#d9d1c3",
+        "#2a2622"
+      ],
+      "condition": "",
+      "fonts": [
+        "Fraunces",
+        "Inter",
+        "Noto Serif SC",
+        "Noto Sans SC"
+      ]
+    },
+    {
+      "key": "web/13-glassmorphism-bento",
+      "id": "13",
+      "group": "web",
+      "name": "Linear暗色发光+Bento网格 Glassmorphism Bento",
+      "mood": "Cân bằng",
+      "path": "assets/style-specimens/web/13-glassmorphism-bento.jpg",
+      "html": "assets/style-specimens/web/13-glassmorphism-bento.html",
+      "imageSha": "d2c6c5e28ca6a2a401e5e89976fe9e74bab884af",
+      "htmlSha": "d631a8b504a5344c32ccac4525f15a00d19222f6",
+      "en": "Glassmorphism Bento",
+      "vi": "Lưới Bento kính mờ",
+      "recognition": "Chữ hình học gọn giữa thẻ tối và viền phát sáng",
+      "layout": "Gom tính năng thành cụm thẻ lớn nhỏ theo ưu tiên",
+      "tradeoff": "Mảng mờ xếp lớp có thể làm chữ mất tương phản",
+      "jobs": [
+        1,
+        2,
+        5
+      ],
+      "colors": [
+        "#08090a",
+        "#5e6ad2",
+        "#f7f8f8",
+        "#8a8f98",
+        "#4ea7fc",
+        "#b59aff"
+      ],
+      "condition": "",
+      "fonts": [
+        "Inter",
+        "Geist Mono",
+        "Noto Sans SC"
+      ]
+    },
+    {
+      "key": "web/14-angled-fluid-gradient",
+      "id": "14",
+      "group": "web",
+      "name": "斜切流体渐变带 Angled Fluid Gradient",
+      "mood": "Cân bằng",
+      "path": "assets/style-specimens/web/14-angled-fluid-gradient.jpg",
+      "html": "assets/style-specimens/web/14-angled-fluid-gradient.html",
+      "imageSha": "aa39e90e55b8df83aa34bf0b49f286113dec92c7",
+      "htmlSha": "cb4828a6eed619a00482761fa5015032f5dcfe6b",
+      "en": "Angled Fluid Gradient",
+      "vi": "Dải chuyển sắc chéo",
+      "recognition": "Chữ không chân tinh gọn và dải nhiều màu",
+      "layout": "Dùng đường cắt chéo ngăn phần mở đầu và lưới bên dưới",
+      "tradeoff": "Chữ trên dải đổi màu cần đo tương phản ở mọi điểm",
+      "jobs": [
+        1,
+        2
+      ],
+      "colors": [
+        "#fff",
+        "#0a2540",
+        "#635bff",
+        "#8a5cff",
+        "#00b8f0",
+        "#7ae6c0"
+      ],
+      "condition": "",
+      "fonts": [
+        "Hanken Grotesk",
+        "Noto Sans SC"
+      ]
+    },
+    {
+      "key": "web/15-utility-colorful-docs",
+      "id": "15",
+      "group": "web",
+      "name": "实用主义彩虹分类文档 Utility-First Colorful Docs",
+      "mood": "Cân bằng",
+      "path": "assets/style-specimens/web/15-utility-colorful-docs.jpg",
+      "html": "assets/style-specimens/web/15-utility-colorful-docs.html",
+      "imageSha": "158636eee7a32d1088298a8288d967e08a8b74b8",
+      "htmlSha": "0262bfbf6dce03952077f920829e73b516f296bc",
+      "en": "Utility-First Colorful Docs",
+      "vi": "Tài liệu phân mục bằng màu",
+      "recognition": "Chữ không chân rõ, mã dùng kiểu độ rộng cố định",
+      "layout": "Ba cột cho menu, bài viết và mục lục, có mã màu danh mục",
+      "tradeoff": "Cần rút cột khi màn hình nhỏ hoặc chỉ có ít mục",
+      "jobs": [
+        0,
+        2,
+        5
+      ],
+      "colors": [
+        "#fff",
+        "#334155",
+        "#e2e8f0",
+        "#475569",
+        "#0f172a",
+        "#2dd4bf"
+      ],
+      "condition": "",
+      "fonts": [
+        "Inter",
+        "JetBrains Mono",
+        "Noto Sans SC"
+      ]
+    },
+    {
+      "key": "web/16-terminal-core",
+      "id": "16",
+      "group": "web",
+      "name": "终端核软未来 Terminal-Core Soft-Futurism（等宽字+等距立方）",
+      "mood": "Cân bằng",
+      "path": "assets/style-specimens/web/16-terminal-core.jpg",
+      "html": "assets/style-specimens/web/16-terminal-core.html",
+      "imageSha": "3824fc3be9f2dc03d7cd46059a5277bb85522c1b",
+      "htmlSha": "ded2a16f056f7883337b646a498ee80a79fd6647",
+      "en": "Terminal-Core Soft-Futurism",
+      "vi": "Giao diện dòng lệnh vị lai nhẹ",
+      "recognition": "Chữ độ rộng cố định đứng chính, đi cùng khối đẳng cự",
+      "layout": "Chia mô-đun nền tối, cho vùng lệnh và minh họa tách rõ",
+      "tradeoff": "Ẩn dụ dòng lệnh có thể khó hiểu với người mới",
+      "jobs": [
+        1,
+        2,
+        5
+      ],
+      "colors": [
+        "#0b0d14",
+        "#f2f0ef",
+        "#8e8d96",
+        "#9d8cff",
+        "#7c6cff",
+        "#4f8cff"
+      ],
+      "condition": "",
+      "fonts": [
+        "Geist Mono",
+        "Inter",
+        "Noto Sans SC"
+      ]
+    },
+    {
+      "key": "web/17-functional-brutalism",
+      "id": "17",
+      "group": "web",
+      "name": "功能主义网格社区 Functional Brutalism（灰线分割+系统字+蓝链接）",
+      "mood": "Tĩnh",
+      "path": "assets/style-specimens/web/17-functional-brutalism.jpg",
+      "html": "assets/style-specimens/web/17-functional-brutalism.html",
+      "imageSha": "c8a78f23934d578b8b4134fd6bc5cd82d9751f2f",
+      "htmlSha": "7bf99e91c3feb49f7450bbe9492bc4b85f9bd64c",
+      "en": "Functional Brutalism",
+      "vi": "Thô mộc chức năng",
+      "recognition": "Chữ hệ thống và liên kết xanh như giao diện web nguyên bản",
+      "layout": "Dùng danh sách sít với đường ngăn mảnh",
+      "tradeoff": "Mật độ cao dễ nặng mắt trong bài dài",
+      "jobs": [
+        0,
+        2,
+        5
+      ],
+      "colors": [
+        "#fbfbfb",
+        "#111",
+        "#e0e0e0",
+        "#0000ee",
+        "#666",
+        "#551a8b"
+      ],
+      "condition": "",
+      "fonts": [
+        "IBM Plex Sans",
+        "Noto Sans SC"
+      ]
+    },
+    {
+      "key": "web/18-gallery-dark",
+      "id": "18",
+      "group": "web",
+      "name": "深色画廊裱框 Gallery Dark（深黑负空间+单列大图+EXIF小字）",
+      "mood": "Tĩnh",
+      "path": "assets/style-specimens/web/18-gallery-dark.jpg",
+      "html": "assets/style-specimens/web/18-gallery-dark.html",
+      "imageSha": "0e1164a1b12630b781e40f86e69e33af83d9438a",
+      "htmlSha": "b4a66752afa201384d22cd5d3225407ac7827915",
+      "en": "Gallery Dark",
+      "vi": "Phòng trưng bày nền tối",
+      "recognition": "Chữ mảnh cỡ nhỏ nhường chỗ cho ảnh",
+      "layout": "Tập trung một ảnh lớn, chú thích dưới ảnh và lề tối rộng",
+      "tradeoff": "Ảnh yếu hoặc thiếu ảnh sẽ làm bố cục mất trọng tâm",
+      "jobs": [
+        1,
+        2,
+        6
+      ],
+      "colors": [
+        "#0a0a0a",
+        "#9a9a9a",
+        "#8a8a8a",
+        "#e6e6e6",
+        "#2c3e63",
+        "#14203a"
+      ],
+      "condition": "",
+      "fonts": [
+        "Inter",
+        "Cormorant Garamond",
+        "Noto Sans SC"
+      ]
+    },
+    {
+      "key": "web/19-swiss-monochrome",
+      "id": "19",
+      "group": "web",
+      "name": "Swiss极致黑白 Swiss Monochrome（Vercel式纯黑白+Geist+锐利边角）",
+      "mood": "Tĩnh",
+      "path": "assets/style-specimens/web/19-swiss-monochrome.jpg",
+      "html": "assets/style-specimens/web/19-swiss-monochrome.html",
+      "imageSha": "b834e0237f5a5e31d9c549ab6b1911a1630d0eee",
+      "htmlSha": "5cf2a244b920f5f1043767d42218005edda40d12",
+      "en": "Swiss Monochrome",
+      "vi": "Thụy Sĩ đen trắng",
+      "recognition": "Chữ hình học gọn, góc vuông, ít màu",
+      "layout": "Căn lưới chính xác với khoảng trắng và đường kẻ nhỏ",
+      "tradeoff": "Khi màu mã hóa nhiều nhóm dữ liệu, cần thêm ký hiệu",
+      "jobs": [
+        2,
+        3,
+        6
+      ],
+      "colors": [
+        "#000",
+        "#fff",
+        "#333",
+        "#a1a1a1",
+        "#444",
+        "#111"
+      ],
+      "condition": "",
+      "fonts": [
+        "Geist",
+        "Geist Mono",
+        "Noto Sans SC"
+      ]
+    },
+    {
+      "key": "web/20-kenya-hara-white-gallery",
+      "id": "20",
+      "group": "web",
+      "name": "日式留白白盒画廊 Kenya Hara White Gallery",
+      "mood": "Tĩnh",
+      "path": "assets/style-specimens/web/20-kenya-hara-white-gallery.jpg",
+      "html": "assets/style-specimens/web/20-kenya-hara-white-gallery.html",
+      "imageSha": "a53edfb911d7008ab5b94ebe5fe9edd8f88539df",
+      "htmlSha": "630c796ba92202f895a217e467929480b590521b",
+      "en": "Kenya Hara White Gallery",
+      "vi": "Phòng tranh trắng kiểu Kenya Hara",
+      "recognition": "Chữ nhỏ giãn nhẹ, khung trắng nhường màu cho ảnh",
+      "layout": "Dùng lưới ảnh như triển lãm, giữ lề thoáng",
+      "tradeoff": "Cần bộ ảnh có chất lượng và đủ sự khác biệt",
+      "jobs": [
+        1,
+        2,
+        6
+      ],
+      "colors": [
+        "#fafafa",
+        "#0a0a0a",
+        "#555",
+        "#666"
+      ],
+      "condition": "",
+      "fonts": [
+        "Inter",
+        "Noto Sans SC"
+      ]
+    },
+    {
+      "key": "ppt/01-neo-swiss-billboard",
+      "id": "01",
+      "group": "ppt",
+      "name": "新瑞士大字报 / Neo-Swiss Billboard Editorial",
+      "mood": "Táo bạo",
+      "path": "assets/style-specimens/ppt/01-neo-swiss-billboard.jpg",
+      "html": "assets/style-specimens/ppt/01-neo-swiss-billboard.html",
+      "imageSha": "45a4f8422029195aab56cd9d3cc84c5d7df67eb8",
+      "htmlSha": "8d3cb36fdc9e0281a7f5bbb0b77cb46adac48bf1",
+      "en": "Neo-Swiss Billboard Editorial",
+      "vi": "Áp phích chữ lớn kiểu Thụy Sĩ mới",
+      "recognition": "Tiêu đề mạnh và số rất lớn trên lưới",
+      "layout": "Một số hoặc một cụm chữ chiếm phần lớn trang",
+      "tradeoff": "Dàn số dày sẽ làm mất hệ phân cấp",
+      "jobs": [
+        1,
+        3,
+        6
+      ],
+      "colors": [
+        "#fff",
+        "#0a0a0a",
+        "#555",
+        "#2d5bff",
+        "#e5e5e5",
+        "#444"
+      ],
+      "condition": "",
+      "fonts": [
+        "Inter",
+        "Geist Mono",
+        "Noto Sans SC"
+      ]
+    },
+    {
+      "key": "ppt/02-black-big-number-stage",
+      "id": "02",
+      "group": "ppt",
+      "name": "黑底巨型数字剧场 / Black Big-Number Stage",
+      "mood": "Táo bạo",
+      "path": "assets/style-specimens/ppt/02-black-big-number-stage.jpg",
+      "html": "assets/style-specimens/ppt/02-black-big-number-stage.html",
+      "imageSha": "d87171e0ee833f308281f93af7ac335d5d694d9d",
+      "htmlSha": "0a3aaefb7d2743b4f67fd11c367bb74e833d1b22",
+      "en": "Black Big-Number Stage",
+      "vi": "Sân khấu số lớn nền đen",
+      "recognition": "Một con số tương phản sáng trên nền tối",
+      "layout": "Đặt số chính giữa hoặc lệch trục với chú thích nhỏ",
+      "tradeoff": "Một số thiếu mẫu số hoặc mốc thời gian dễ gây hiểu lầm",
+      "jobs": [
+        1,
+        3,
+        6
+      ],
+      "colors": [
+        "#000",
+        "#fff",
+        "#2997ff",
+        "#a1a1a6",
+        "#86868b"
+      ],
+      "condition": "",
+      "fonts": [
+        "Inter",
+        "Noto Sans SC"
+      ]
+    },
+    {
+      "key": "ppt/03-mono-brand-type-hero",
+      "id": "03",
+      "group": "ppt",
+      "name": "高饱和单色品牌撞色海报 / Mono-Brand Type-as-Hero",
+      "mood": "Táo bạo",
+      "path": "assets/style-specimens/ppt/03-mono-brand-type-hero.jpg",
+      "html": "assets/style-specimens/ppt/03-mono-brand-type-hero.html",
+      "imageSha": "ece74b82d4aa307d3ecc14d7e04ade9017ef2f88",
+      "htmlSha": "588ae38008bed33bae12d30e1a40f5735cea2bd5",
+      "en": "Mono-Brand Type-as-Hero",
+      "vi": "Chữ chủ đạo trên một màu thương hiệu",
+      "recognition": "Chữ trưng bày lớn, tương phản rõ trên nền thương hiệu",
+      "layout": "Một thông điệp ngắn trên một mảng màu tràn lề",
+      "tradeoff": "Nội dung dài khiến hiệu ứng áp phích giảm mạnh",
+      "jobs": [
+        1,
+        3,
+        7
+      ],
+      "colors": [
+        "#1ed760",
+        "#000",
+        "#fff"
+      ],
+      "condition": "",
+      "fonts": [
+        "Archivo",
+        "Noto Sans SC"
+      ]
+    },
+    {
+      "key": "ppt/04-full-bleed-gradient-manifesto",
+      "id": "04",
+      "group": "ppt",
+      "name": "全幅渐变宣言版式 / Full-Bleed Gradient Manifesto",
+      "mood": "Táo bạo",
+      "path": "assets/style-specimens/ppt/04-full-bleed-gradient-manifesto.jpg",
+      "html": "assets/style-specimens/ppt/04-full-bleed-gradient-manifesto.html",
+      "imageSha": "239d5ea0f81c5fbe40798665ac60e2bdd46656d7",
+      "htmlSha": "2f71fca5dca4d681298f6b79153acd14f7b4d20e",
+      "en": "Full-Bleed Gradient Manifesto",
+      "vi": "Tuyên ngôn chuyển sắc tràn khung",
+      "recognition": "Chữ lớn, ít chữ và nền chuyển sắc",
+      "layout": "Một cụm thông điệp bao trùm khung",
+      "tradeoff": "Dùng sai khi người xem cần tra số nhanh",
+      "jobs": [
+        1,
+        3,
+        7
+      ],
+      "colors": [
+        "#ff7a18",
+        "#f4413f",
+        "#c2186b",
+        "#fff"
+      ],
+      "condition": "",
+      "fonts": [
+        "Archivo",
+        "Anton",
+        "Noto Sans SC"
+      ]
+    },
+    {
+      "key": "ppt/05-candy-lecture-stage",
+      "id": "05",
+      "group": "ppt",
+      "name": "CS50单概念糖果舞台 / Candy-Color Lecture Stage",
+      "mood": "Táo bạo",
+      "path": "assets/style-specimens/ppt/05-candy-lecture-stage.jpg",
+      "html": "assets/style-specimens/ppt/05-candy-lecture-stage.html",
+      "imageSha": "20c36b2982fa39b3d98e3f5c4e404ccc2ce5dfd1",
+      "htmlSha": "c211034f4e590120b1878b0bf2715b27c38a255d",
+      "en": "Candy-Color Lecture Stage",
+      "vi": "Sân khấu bài giảng màu kẹo",
+      "recognition": "Chữ lớn thân thiện trên nền đậm và hình đơn giản",
+      "layout": "Mỗi trang một khái niệm, ví dụ đặt vào một khối chính",
+      "tradeoff": "Cần cấu trúc khác khi phải trình bày nhiều công thức cùng lúc",
+      "jobs": [
+        0,
+        3,
+        7
+      ],
+      "colors": [
+        "#1b1424",
+        "#0a0a0a",
+        "#fff",
+        "#ff2d95",
+        "#00e5ff",
+        "#141414"
+      ],
+      "condition": "",
+      "fonts": [
+        "Inter",
+        "JetBrains Mono",
+        "Noto Sans SC"
+      ]
+    },
+    {
+      "key": "ppt/06-playful-collins-editorial",
+      "id": "06",
+      "group": "ppt",
+      "name": "玩味手绘极简 / Playful Maximalist Editorial (Collins式)",
+      "mood": "Táo bạo",
+      "path": "assets/style-specimens/ppt/06-playful-collins-editorial.jpg",
+      "html": "assets/style-specimens/ppt/06-playful-collins-editorial.html",
+      "imageSha": "0ef03a58c9d37c45246544421855ffe0b6ae9d47",
+      "htmlSha": "8cf65ad48de5f0f1fed2887f2d1ca2f7cb4e5fb2",
+      "en": "Playful Maximalist Editorial",
+      "vi": "Biên tập vui nhộn nhiều lớp",
+      "recognition": "Chữ tiêu đề nổi cùng nét vẽ tay",
+      "layout": "Giữ một trục đọc rồi gài minh họa ở các điểm chuyển",
+      "tradeoff": "Nét vẽ phải phục vụ nội dung nếu báo cáo có nhiều dữ kiện",
+      "jobs": [
+        0,
+        1,
+        3
+      ],
+      "colors": [
+        "#ffe01b",
+        "#111",
+        "#e8472b",
+        "#2b6bff",
+        "#fff"
+      ],
+      "condition": "",
+      "fonts": [
+        "Fraunces",
+        "Noto Serif SC",
+        "Inter"
+      ]
+    },
+    {
+      "key": "ppt/07-irreverent-pop",
+      "id": "07",
+      "group": "ppt",
+      "name": "不羁玩梗流行版 / Irreverent Pop (Reddit式)",
+      "mood": "Táo bạo",
+      "path": "assets/style-specimens/ppt/07-irreverent-pop.jpg",
+      "html": "assets/style-specimens/ppt/07-irreverent-pop.html",
+      "imageSha": "bbd2f7d5bca2bbe07f6f51c81c9a69847e8334dd",
+      "htmlSha": "38b3a5239420aa0ab87059743bed4826da2f999c",
+      "en": "Irreverent Pop",
+      "vi": "Đại chúng hài hước",
+      "recognition": "Chữ lớn, màu mạnh và yếu tố đùa thị giác",
+      "layout": "Đặt điểm gây cười trước, gom phần giải thích sau",
+      "tradeoff": "Thận trọng với nội dung nhạy cảm hoặc thông báo nghiêm túc",
+      "jobs": [
+        1,
+        3,
+        7
+      ],
+      "colors": [
+        "#ff4500",
+        "#000",
+        "#fff6d8",
+        "#ffe01b",
+        "#fff",
+        "#39ff14"
+      ],
+      "condition": "",
+      "fonts": [
+        "Archivo",
+        "Space Grotesk",
+        "Noto Sans SC"
+      ]
+    },
+    {
+      "key": "ppt/08-y2k-inflated-wrapped",
+      "id": "08",
+      "group": "ppt",
+      "name": "Y2K膨胀大字 / Maximalist 3D-Type (Wrapped式)",
+      "mood": "Táo bạo",
+      "path": "assets/style-specimens/ppt/08-y2k-inflated-wrapped.jpg",
+      "html": "assets/style-specimens/ppt/08-y2k-inflated-wrapped.html",
+      "imageSha": "9030c1a2f1b587ab907efaf69929e82b42b7f586",
+      "htmlSha": "99aa4199df0a78c6220aa3a1e615b354d0dfd7fc",
+      "en": "Maximalist 3D-Type",
+      "vi": "Chữ khối 3D Y2K",
+      "recognition": "Chữ khối căng phồng và màu bão hòa",
+      "layout": "Tách chữ trang trí khỏi lớp chữ cần đọc",
+      "tradeoff": "Tiêu đề dài hoặc thiếu hình dựng tốt làm giảm độ đọc",
+      "jobs": [
+        1,
+        3,
+        7
+      ],
+      "colors": [
+        "#ff2e93",
+        "#fff",
+        "#00d9e8",
+        "#ff8a00",
+        "#2b1bff",
+        "#000"
+      ],
+      "condition": "",
+      "fonts": [
+        "Archivo Black",
+        "Anton",
+        "Noto Sans SC"
+      ]
+    },
+    {
+      "key": "ppt/09-bento-grid",
+      "id": "09",
+      "group": "ppt",
+      "name": "Bento便当格模块网格 / Bento Grid",
+      "mood": "Cân bằng",
+      "path": "assets/style-specimens/ppt/09-bento-grid.jpg",
+      "html": "assets/style-specimens/ppt/09-bento-grid.html",
+      "imageSha": "7d7f626fb9c14a7522e5c393a59ce7c2b7b7e495",
+      "htmlSha": "a9531cfc8a8781b34a747ac56b03cb957826f23f",
+      "en": "Bento Grid",
+      "vi": "Lưới thẻ Bento",
+      "recognition": "Chữ rõ theo cấp và thẻ lớn nhỏ khác nhau",
+      "layout": "Phân nhóm nội dung vào các ô có trọng số",
+      "tradeoff": "Dễ chia vụn khi nội dung cần đọc theo thứ tự duy nhất",
+      "jobs": [
+        1,
+        3,
+        6
+      ],
+      "colors": [
+        "#f5f5f7",
+        "#1d1d1f",
+        "#6e6e73",
+        "#fff",
+        "#424245",
+        "#0071e3"
+      ],
+      "condition": "",
+      "fonts": [
+        "Inter",
+        "Geist Mono",
+        "Noto Sans SC"
+      ]
+    },
+    {
+      "key": "ppt/10-dark-hairline-terminal",
+      "id": "10",
+      "group": "ppt",
+      "name": "Neo-Swiss暗色终端美学 / Dark Hairline Terminal",
+      "mood": "Cân bằng",
+      "path": "assets/style-specimens/ppt/10-dark-hairline-terminal.jpg",
+      "html": "assets/style-specimens/ppt/10-dark-hairline-terminal.html",
+      "imageSha": "7edb353bf47aec0455027ea7a247e43ad12a61a2",
+      "htmlSha": "9f1f7e97db1b8bbd8596ed5530231b15243a97b1",
+      "en": "Dark Hairline Terminal",
+      "vi": "Giao diện tối với đường kẻ siêu mảnh",
+      "recognition": "Chữ kỹ thuật và đường kẻ mảnh trên nền tối",
+      "layout": "Dùng lưới thẳng, nhãn nhỏ, ưu tiên đường dữ liệu",
+      "tradeoff": "Chữ và nét mảnh có thể chìm khi chiếu ở phòng sáng",
+      "jobs": [
+        3,
+        5,
+        6
+      ],
+      "colors": [
+        "#0d0d0f",
+        "#ededef",
+        "#262629",
+        "#8b8b93",
+        "#7c7cff",
+        "#a1a1aa"
+      ],
+      "condition": "",
+      "fonts": [
+        "Inter Tight",
+        "JetBrains Mono",
+        "Noto Sans SC"
+      ]
+    },
+    {
+      "key": "ppt/11-two-font-consulting",
+      "id": "11",
+      "group": "ppt",
+      "name": "双字体咨询版 / Two-Font Consulting (Bower式)",
+      "mood": "Cân bằng",
+      "path": "assets/style-specimens/ppt/11-two-font-consulting.jpg",
+      "html": "assets/style-specimens/ppt/11-two-font-consulting.html",
+      "imageSha": "0e42d36500763aa0a851e2c6d7ebff4509dc4442",
+      "htmlSha": "6af2caa30e6b426d8a3f0696d3382d7923e4cb55",
+      "en": "Two-Font Consulting",
+      "vi": "Tư vấn hai kiểu chữ",
+      "recognition": "Hai họ chữ phân vai cho luận điểm và chú thích",
+      "layout": "Lưới chặt, một tiêu đề kết luận và nội dung đối chứng",
+      "tradeoff": "Đơn điệu khi slide dùng nhiều ảnh cảm xúc",
+      "jobs": [
+        3,
+        6
+      ],
+      "colors": [
+        "#efebe4",
+        "#051c2c",
+        "#00805a",
+        "#27394a",
+        "#fff",
+        "#5fd3a6"
+      ],
+      "condition": "",
+      "fonts": [
+        "Noto Serif SC",
+        "Noto Sans SC",
+        "Fraunces",
+        "Inter"
+      ]
+    },
+    {
+      "key": "ppt/12-diagram-isotype",
+      "id": "12",
+      "group": "ppt",
+      "name": "图谱箭头企业版 / Diagram-Driven Isotype",
+      "mood": "Cân bằng",
+      "path": "assets/style-specimens/ppt/12-diagram-isotype.jpg",
+      "html": "assets/style-specimens/ppt/12-diagram-isotype.html",
+      "imageSha": "eb07875378c2021018808b32f5b9fda9ef67cfef",
+      "htmlSha": "86157af6d13ffe3fabfd9ed08284f15800d425e4",
+      "en": "Diagram-Driven Isotype",
+      "vi": "Sơ đồ doanh nghiệp dùng biểu tượng",
+      "recognition": "Chữ chức năng với biểu tượng và mũi tên hệ thống",
+      "layout": "Nhóm theo luồng hoặc quan hệ, đặt chú thích bên cạnh",
+      "tradeoff": "Luồng quá nhiều nhánh sẽ cần tách thành nhiều trang",
+      "jobs": [
+        0,
+        3,
+        4
+      ],
+      "colors": [
+        "#f4f7fb",
+        "#0b2545",
+        "#4a5f7a",
+        "#1b6fd1",
+        "#fff",
+        "#2e83e0"
+      ],
+      "condition": "",
+      "fonts": [
+        "Noto Sans SC",
+        "IBM Plex Sans"
+      ]
+    },
+    {
+      "key": "ppt/13-diagrammatic-minimalism",
+      "id": "13",
+      "group": "ppt",
+      "name": "单图母图概念图解 / Diagrammatic Minimalism",
+      "mood": "Cân bằng",
+      "path": "assets/style-specimens/ppt/13-diagrammatic-minimalism.jpg",
+      "html": "assets/style-specimens/ppt/13-diagrammatic-minimalism.html",
+      "imageSha": "21d900aad18ce25c5b8362f16d56fdf66aa93e3b",
+      "htmlSha": "df9d317727b76ebd6cae8f0f358b1f8b74926c6f",
+      "en": "Diagrammatic Minimalism",
+      "vi": "Tối giản với một sơ đồ trung tâm",
+      "recognition": "Chữ ít, đặt quanh một hình giải thích chính",
+      "layout": "Giữ một sơ đồ lớn, chỉ chú giải điểm cần hiểu",
+      "tradeoff": "Một hình đơn lẻ khó đủ khi cần trình bày nhiều giả thuyết",
+      "jobs": [
+        0,
+        3,
+        4
+      ],
+      "colors": [
+        "#faf9f6",
+        "#111",
+        "#6b6b6b",
+        "#333",
+        "#e4572e"
+      ],
+      "condition": "",
+      "fonts": [
+        "Noto Sans SC",
+        "Jost"
+      ]
+    },
+    {
+      "key": "ppt/14-narrative-sparkline",
+      "id": "14",
+      "group": "ppt",
+      "name": "Sparkline叙事波形 / Narrative Sparkline (Duarte式)",
+      "mood": "Cân bằng",
+      "path": "assets/style-specimens/ppt/14-narrative-sparkline.jpg",
+      "html": "assets/style-specimens/ppt/14-narrative-sparkline.html",
+      "imageSha": "7a1fc73f27b29412be9635bb648c3545b072eb6f",
+      "htmlSha": "3fe8fd3cd08753af76b388fc9b93cb3e8fba49e0",
+      "en": "Narrative Sparkline",
+      "vi": "Kể chuyện bằng đường xu hướng nhỏ",
+      "recognition": "Chữ đánh dấu thời điểm, đường dữ liệu dẫn chuyện",
+      "layout": "Ghim chú thích vào đúng mốc chuyển động của dữ liệu",
+      "tradeoff": "Cần trục và đơn vị nếu người xem phải đọc giá trị chính xác",
+      "jobs": [
+        3,
+        4,
+        6
+      ],
+      "colors": [
+        "#0d1320",
+        "#e8ecf3",
+        "#9aa6ba",
+        "#ff8a1f"
+      ],
+      "condition": "",
+      "fonts": [
+        "Noto Sans SC",
+        "Inter",
+        "Geist Mono"
+      ]
+    },
+    {
+      "key": "ppt/15-assertion-evidence",
+      "id": "15",
+      "group": "ppt",
+      "name": "断言-证据 / Tufte信息设计",
+      "mood": "Tĩnh",
+      "path": "assets/style-specimens/ppt/15-assertion-evidence.jpg",
+      "html": "assets/style-specimens/ppt/15-assertion-evidence.html",
+      "imageSha": "5f8b46be49387c275f57321dc86af1233a87367b",
+      "htmlSha": "6653edad404241c242850fb6fcdb725f3a34d5c4",
+      "en": "Assertion–Evidence / Tufte",
+      "vi": "Luận điểm và bằng chứng",
+      "recognition": "Câu kết luận rõ và chú thích trực tiếp trên bằng chứng",
+      "layout": "Mỗi slide một kết luận, biểu đồ hoặc hình đứng giữa trang",
+      "tradeoff": "Đòi hỏi bằng chứng rõ, ghi nguồn và điều kiện đo",
+      "jobs": [
+        0,
+        3,
+        6
+      ],
+      "colors": [
+        "#fffefb",
+        "#1a1a1a",
+        "#444",
+        "#666"
+      ],
+      "condition": "",
+      "fonts": [
+        "Noto Serif SC",
+        "Noto Sans SC",
+        "Source Serif 4",
+        "Inter"
+      ]
+    },
+    {
+      "key": "ppt/16-institutional-swiss",
+      "id": "16",
+      "group": "ppt",
+      "name": "瑞士机构极简 / Institutional Swiss Minimal",
+      "mood": "Tĩnh",
+      "path": "assets/style-specimens/ppt/16-institutional-swiss.jpg",
+      "html": "assets/style-specimens/ppt/16-institutional-swiss.html",
+      "imageSha": "ca315fb0220b8af53306b5758c29f2bc70747491",
+      "htmlSha": "c02b024111c7ebd847ba94671a467d9325cbfb51",
+      "en": "Institutional Swiss Minimal",
+      "vi": "Tối giản Thụy Sĩ kiểu thể chế",
+      "recognition": "Chữ không chân rõ, lề và lưới ổn định",
+      "layout": "Căn trái nhất quán, dẫn mắt bằng tỷ lệ chữ",
+      "tradeoff": "Có thể lạnh với nội dung cộng đồng cần nhiều chất liệu đời sống",
+      "jobs": [
+        3,
+        6
+      ],
+      "colors": [
+        "#fff",
+        "#111",
+        "#e5452b",
+        "#6a6a6a",
+        "#333"
+      ],
+      "condition": "",
+      "fonts": [
+        "Noto Sans SC",
+        "Inter"
+      ]
+    },
+    {
+      "key": "ppt/17-editorial-longform",
+      "id": "17",
+      "group": "ppt",
+      "name": "杂志编辑长文流 / Editorial Longform",
+      "mood": "Tĩnh",
+      "path": "assets/style-specimens/ppt/17-editorial-longform.jpg",
+      "html": "assets/style-specimens/ppt/17-editorial-longform.html",
+      "imageSha": "c69402e0e7f5724812a6345df54c6d38bd30517b",
+      "htmlSha": "72f9173fe22b37f65562fa01828b81d0b57a27a3",
+      "en": "Editorial Longform",
+      "vi": "Biên tập bài dài kiểu tạp chí",
+      "recognition": "Tiêu đề, đoạn dẫn và trích dẫn có nhịp riêng",
+      "layout": "Dàn như bài tạp chí với phân đoạn và nhịp nghỉ",
+      "tradeoff": "Chữ nhiều dễ khó đọc trên máy chiếu",
+      "jobs": [
+        0,
+        3,
+        6
+      ],
+      "colors": [
+        "#fbfaf8",
+        "#1b1a22",
+        "#6a6872",
+        "#635bff",
+        "#2b2a33",
+        "#4a4852"
+      ],
+      "condition": "",
+      "fonts": [
+        "Noto Serif SC",
+        "Noto Sans SC",
+        "Newsreader",
+        "Inter"
+      ]
+    },
+    {
+      "key": "ppt/18-humanist-rounded-cards",
+      "id": "18",
+      "group": "ppt",
+      "name": "人文圆角卡片 / Humanist Rounded Cards (Khan式)",
+      "mood": "Tĩnh",
+      "path": "assets/style-specimens/ppt/18-humanist-rounded-cards.jpg",
+      "html": "assets/style-specimens/ppt/18-humanist-rounded-cards.html",
+      "imageSha": "8ff05518e4d89d67e3c0ee343314eca9ae05894c",
+      "htmlSha": "4150e0d188b267c11129665a859ca709d638d21b",
+      "en": "Humanist Rounded Cards",
+      "vi": "Thẻ bo tròn thân thiện",
+      "recognition": "Chữ dễ đọc, cong mềm và mảng màu gần gũi",
+      "layout": "Đưa từng ý vào một thẻ, dùng khoảng đệm rộng",
+      "tradeoff": "Bo tròn và mảng màu mềm có thể làm nhẹ thông điệp nghiêm túc",
+      "jobs": [
+        0,
+        3,
+        7
+      ],
+      "colors": [
+        "#fbf6ec",
+        "#21302b",
+        "#d9f2ea",
+        "#0a5c4b",
+        "#0a3d32",
+        "#3e4f49"
+      ],
+      "condition": "",
+      "fonts": [
+        "Noto Serif SC",
+        "Noto Sans SC",
+        "Source Serif 4",
+        "Nunito Sans"
+      ]
+    },
+    {
+      "key": "ppt/19-dense-research-report",
+      "id": "19",
+      "group": "ppt",
+      "name": "研报密集图表 / Dense Research Report (Meeker式)",
+      "mood": "Tĩnh",
+      "path": "assets/style-specimens/ppt/19-dense-research-report.jpg",
+      "html": "assets/style-specimens/ppt/19-dense-research-report.html",
+      "imageSha": "4d8e474f4b47f2c902925589dcb15e4d68cd448d",
+      "htmlSha": "fef78ee93d3bc892ab61d77ae7ff004cb6de0d7d",
+      "en": "Dense Research Report",
+      "vi": "Báo cáo nhiều biểu đồ",
+      "recognition": "Nhãn, số liệu và chú thích ngắn theo lưới",
+      "layout": "Dồn nhiều biểu đồ vào bố cục có trật tự",
+      "tradeoff": "Cần một kết luận nổi bật nếu dùng trong buổi trình bày ngắn",
+      "jobs": [
+        3,
+        4,
+        6
+      ],
+      "colors": [
+        "#fff",
+        "#111",
+        "#555",
+        "#0066ff",
+        "#f2f6ff",
+        "#444"
+      ],
+      "condition": "",
+      "fonts": [
+        "Noto Sans SC",
+        "Inter",
+        "Geist Mono"
+      ]
+    },
+    {
+      "key": "ppt/20-all-text-manifesto",
+      "id": "20",
+      "group": "ppt",
+      "name": "纯文字宣言备忘录 / All-Text Manifesto (Netflix/Amazon式)",
+      "mood": "Tĩnh",
+      "path": "assets/style-specimens/ppt/20-all-text-manifesto.jpg",
+      "html": "assets/style-specimens/ppt/20-all-text-manifesto.html",
+      "imageSha": "f6977133178b9974f3f1b41632e1f27112cecd42",
+      "htmlSha": "1127b155abc01bcf6636fa05e40646e7ae33d22a",
+      "en": "All-Text Manifesto",
+      "vi": "Bản tuyên ngôn thuần chữ",
+      "recognition": "Chữ và khoảng trắng đảm nhiệm phân cấp",
+      "layout": "Đặt một luận điểm mỗi cụm, dùng lề vững và câu ngắn",
+      "tradeoff": "Không phù hợp khi người xem cần nhìn mẫu hoặc dữ liệu trực tiếp",
+      "jobs": [
+        1,
+        3,
+        6
+      ],
+      "colors": [
+        "#0a0a0a",
+        "#f2f2f2",
+        "#e50914",
+        "#c9c9c9",
+        "#fff",
+        "#8a8a8a"
+      ],
+      "condition": "",
+      "fonts": [
+        "Noto Serif SC",
+        "Noto Sans SC",
+        "Newsreader"
+      ]
+    },
+    {
+      "key": "info/01-personal-annual-report",
+      "id": "01",
+      "group": "info",
+      "name": "个人数据印刷年报 / Personal Annual Report（Feltron式）",
+      "mood": "Táo bạo",
+      "path": "assets/style-specimens/info/01-personal-annual-report.jpg",
+      "html": "assets/style-specimens/info/01-personal-annual-report.html",
+      "imageSha": "598f79f6cffdc8b95a1ac673da4c0a6dfa51972a",
+      "htmlSha": "7bc0de1b2139522f48783681114f90e4ae2bb3aa",
+      "en": "Personal Annual Report",
+      "vi": "Niên giám dữ liệu cá nhân",
+      "recognition": "Số và chữ nhỏ tạo cảm giác ấn phẩm in",
+      "layout": "Sắp các biểu đồ nhỏ theo cụm, có chỉ mục và nguồn",
+      "tradeoff": "Thiếu dữ liệu dài hạn thì khó tạo chiều sâu",
+      "jobs": [
+        4,
+        6
+      ],
+      "colors": [
+        "#f3eee4",
+        "#1b1b1b",
+        "#d8341c",
+        "#4b6479",
+        "#c99a2e",
+        "#555"
+      ],
+      "condition": "",
+      "fonts": [
+        "Archivo",
+        "Inter",
+        "Noto Sans SC"
+      ]
+    },
+    {
+      "key": "info/02-explanation-graphics",
+      "id": "02",
+      "group": "info",
+      "name": "解释性图解 / Explanation Graphics（Nigel Holmes式）",
+      "mood": "Táo bạo",
+      "path": "assets/style-specimens/info/02-explanation-graphics.jpg",
+      "html": "assets/style-specimens/info/02-explanation-graphics.html",
+      "imageSha": "102e892ad167e6903183a2e202ddb09f39278f08",
+      "htmlSha": "0754f760bb94658c0cb6e67af5d3ec0084a96ba9",
+      "en": "Explanation Graphics",
+      "vi": "Đồ họa giải thích",
+      "recognition": "Nét minh họa, mũi tên và nhãn rõ",
+      "layout": "Tổ chức quanh hành động hoặc cơ chế theo từng bước",
+      "tradeoff": "Cần kiểm tra đơn giản hóa có làm sai cơ chế hay không",
+      "jobs": [
+        0,
+        4,
+        7
+      ],
+      "colors": [
+        "#ffe9a8",
+        "#161616",
+        "#ef4b3c",
+        "#2e86de",
+        "#2fb67c",
+        "#ffc93c"
+      ],
+      "condition": "",
+      "fonts": [
+        "Baloo 2",
+        "Nunito",
+        "Noto Sans SC",
+        "ZCOOL KuaiLe",
+        "Long Cang"
+      ]
+    },
+    {
+      "key": "info/03-cross-section-epic",
+      "id": "03",
+      "group": "info",
+      "name": "巨幅剖面手绘 / Cross-Section Epic（SCMP Arranz式）",
+      "mood": "Táo bạo",
+      "path": "assets/style-specimens/info/03-cross-section-epic.jpg",
+      "html": "assets/style-specimens/info/03-cross-section-epic.html",
+      "imageSha": "f42ef3d40adafea385c5378d334114e5094b8d86",
+      "htmlSha": "39dd5cdaaae86250b055acb75cff023c01b2de88",
+      "en": "Cross-Section Epic",
+      "vi": "Minh họa mặt cắt khổ lớn",
+      "recognition": "Một hình cắt lớp lớn cùng chú thích định vị",
+      "layout": "Đặt mô hình ở trung tâm, dùng đường dẫn ngắn",
+      "tradeoff": "Phụ thuộc vào hình minh họa chính xác và có quyền sử dụng",
+      "jobs": [
+        0,
+        4,
+        6
+      ],
+      "colors": [
+        "#1d1711",
+        "#e9cfa2",
+        "#ff9a3d",
+        "#f1e3c8",
+        "#2a2018",
+        "#e7d8bc"
+      ],
+      "condition": "",
+      "fonts": [
+        "Source Serif 4",
+        "Noto Serif SC",
+        "Noto Sans SC",
+        "Inter"
+      ]
+    },
+    {
+      "key": "info/04-magazine-pop-data",
+      "id": "04",
+      "group": "info",
+      "name": "杂志撞色数据页 / Magazine Pop Data（Businessweek式）",
+      "mood": "Táo bạo",
+      "path": "assets/style-specimens/info/04-magazine-pop-data.jpg",
+      "html": "assets/style-specimens/info/04-magazine-pop-data.html",
+      "imageSha": "37107de469a8afd1f71b423566fe8e431a1d5a05",
+      "htmlSha": "f49f020777b5da29b0ba058ab2b3fd92c7387a8c",
+      "en": "Magazine Pop Data",
+      "vi": "Dữ liệu màu mạnh kiểu tạp chí",
+      "recognition": "Chữ lớn đối trọng với mảng màu bão hòa",
+      "layout": "Tách cụm biểu đồ bằng mảng màu và ô chú thích",
+      "tradeoff": "Tránh dùng màu trang trí trùng màu mã hóa số liệu",
+      "jobs": [
+        1,
+        4,
+        7
+      ],
+      "colors": [
+        "#f6ee00",
+        "#0e0e0e",
+        "#f5f2ea",
+        "#fff"
+      ],
+      "condition": "",
+      "fonts": [
+        "Anton",
+        "IBM Plex Sans",
+        "ZCOOL QingKe HuangYou",
+        "Noto Sans SC"
+      ]
+    },
+    {
+      "key": "info/05-isotype",
+      "id": "05",
+      "group": "info",
+      "name": "ISOTYPE图形统计 / Neurath–Arntz",
+      "mood": "Táo bạo",
+      "path": "assets/style-specimens/info/05-isotype.jpg",
+      "html": "assets/style-specimens/info/05-isotype.html",
+      "imageSha": "7e6c6a546231dadc91651897571e97acf70d8889",
+      "htmlSha": "4c4829dda91d731184d03ab293e2178a1e12373b",
+      "en": "Neurath–Arntz / ISOTYPE",
+      "vi": "Thống kê bằng biểu tượng",
+      "recognition": "Hình người hoặc vật biểu thị đơn vị quy đổi",
+      "layout": "Xếp ký hiệu theo hàng và giải thích mỗi hình đại diện bao nhiêu",
+      "tradeoff": "Số lẻ khó thể hiện nếu thiếu chú giải phân đoạn",
+      "jobs": [
+        0,
+        4,
+        6
+      ],
+      "colors": [
+        "#f0e8d6",
+        "#1a1a1a",
+        "#c8321f",
+        "#2a5a89",
+        "#d6a022"
+      ],
+      "condition": "",
+      "fonts": [
+        "Jost",
+        "Noto Sans SC"
+      ]
+    },
+    {
+      "key": "info/06-data-humanism",
+      "id": "06",
+      "group": "info",
+      "name": "数据人文主义手绘图谱 / Data Humanism（Lupi式）",
+      "mood": "Táo bạo",
+      "path": "assets/style-specimens/info/06-data-humanism.jpg",
+      "html": "assets/style-specimens/info/06-data-humanism.html",
+      "imageSha": "f0ed2da6e89793a0d107deb75846f485dbb4b68a",
+      "htmlSha": "4c9f265e141b6210d984149e7272aff67a44ba6b",
+      "en": "Data Humanism",
+      "vi": "Dữ liệu mang dấu vết con người",
+      "recognition": "Nét mềm, ký hiệu thủ công và chú giải chi tiết",
+      "layout": "Để dữ liệu thành cụm ký hiệu có trật tự giải mã",
+      "tradeoff": "Khó tra nhanh nếu quy tắc ký hiệu quá nhiều lớp",
+      "jobs": [
+        4,
+        6,
+        7
+      ],
+      "colors": [
+        "#f5eedd",
+        "#2b2620",
+        "#e4604a",
+        "#2e6a58",
+        "#dfa22b",
+        "#5a4080"
+      ],
+      "condition": "",
+      "fonts": [
+        "Noto Serif SC",
+        "Noto Sans SC",
+        "Long Cang",
+        "Inter"
+      ]
+    },
+    {
+      "key": "info/07-scrollytelling",
+      "id": "07",
+      "group": "info",
+      "name": "滚动叙事数据长卷 / Scrollytelling（The Pudding式）",
+      "mood": "Táo bạo",
+      "path": "assets/style-specimens/info/07-scrollytelling.jpg",
+      "html": "assets/style-specimens/info/07-scrollytelling.html",
+      "imageSha": "8e036dc70ace6efe3dd7dc330d2cc7c162d84d49",
+      "htmlSha": "8adf1765e9121782be237785f7056a0612e9a14a",
+      "en": "Scrollytelling",
+      "vi": "Kể chuyện dữ liệu khi cuộn",
+      "recognition": "Biểu đồ giữ vai trò chính, chữ ngắn theo từng cảnh",
+      "layout": "Xếp bằng chứng theo trình tự, mỗi bước một thay đổi",
+      "tradeoff": "Cần phiên bản đọc liền khi xuất thành ảnh phẳng",
+      "jobs": [
+        0,
+        2,
+        4
+      ],
+      "colors": [
+        "#13213b",
+        "#ffd23f",
+        "#f4f1e8",
+        "#8ea0c2",
+        "#fff",
+        "#c5d0e6"
+      ],
+      "condition": "",
+      "fonts": [
+        "Inter",
+        "Source Serif 4",
+        "Noto Sans SC",
+        "Noto Serif SC"
+      ]
+    },
+    {
+      "key": "info/08-cartographic-lead",
+      "id": "08",
+      "group": "info",
+      "name": "地图即主角 / Cartographic Lead（Stamen式）",
+      "mood": "Táo bạo",
+      "path": "assets/style-specimens/info/08-cartographic-lead.jpg",
+      "html": "assets/style-specimens/info/08-cartographic-lead.html",
+      "imageSha": "7f640a79c9d1e60ead96ba55a4e2c9820eb6ae14",
+      "htmlSha": "de1ea3c6f66c448562a2835627c472191217ef88",
+      "en": "Cartographic Lead",
+      "vi": "Bản đồ làm chủ đạo",
+      "recognition": "Nhãn địa danh rõ và chú giải theo lớp",
+      "layout": "Đặt bản đồ chiếm phần lớn diện tích, gắn chú thích theo tọa độ",
+      "tradeoff": "Cần dữ liệu địa lý chính xác và tỷ lệ thích hợp",
+      "jobs": [
+        0,
+        4,
+        6
+      ],
+      "colors": [
+        "#0e0f10",
+        "#f2f0ea",
+        "#ff5b2e",
+        "#cfcbc2",
+        "#9a968c",
+        "#6a675f"
+      ],
+      "condition": "",
+      "fonts": [
+        "IBM Plex Sans",
+        "IBM Plex Mono",
+        "Noto Sans SC"
+      ]
+    },
+    {
+      "key": "info/09-newsroom-chart",
+      "id": "09",
+      "group": "info",
+      "name": "数据新闻图表规范 / Newsroom Chart System（FT式）",
+      "mood": "Cân bằng",
+      "path": "assets/style-specimens/info/09-newsroom-chart.jpg",
+      "html": "assets/style-specimens/info/09-newsroom-chart.html",
+      "imageSha": "35b99d3228f8e1989c014f7efcd918070827d176",
+      "htmlSha": "33d14f8a8e52de00bbbb5b39cfb8611a3659bc11",
+      "en": "Newsroom Chart System",
+      "vi": "Hệ biểu đồ newsroom",
+      "recognition": "Trục, đơn vị và nguồn được viết rõ",
+      "layout": "Dùng lưới biểu đồ nhất quán, chú thích tại điểm cần đọc",
+      "tradeoff": "Biểu đồ cần ghi ngữ cảnh và mốc so sánh để tránh suy diễn",
+      "jobs": [
+        4,
+        6
+      ],
+      "colors": [
+        "#fff1e5",
+        "#33302e",
+        "#e6d9ce",
+        "#990f3d",
+        "#0d7680",
+        "#0f5499"
+      ],
+      "condition": "",
+      "fonts": [
+        "Inter",
+        "Noto Sans SC",
+        "IBM Plex Mono"
+      ]
+    },
+    {
+      "key": "info/10-computational-portrait",
+      "id": "10",
+      "group": "info",
+      "name": "计算式数据肖像 / Computational Portrait（Fathom式）",
+      "mood": "Cân bằng",
+      "path": "assets/style-specimens/info/10-computational-portrait.jpg",
+      "html": "assets/style-specimens/info/10-computational-portrait.html",
+      "imageSha": "7aed9ae7533fc6de9615712d7a471899ca9b69a0",
+      "htmlSha": "9531e64200c71042882efb1705a12952fa74e10d",
+      "en": "Computational Portrait",
+      "vi": "Chân dung dữ liệu tính toán",
+      "recognition": "Đồ thị hoặc dấu lặp tạo hình tổng thể",
+      "layout": "Tổ chức dạng trường dữ liệu, kèm chìa khóa giải mã",
+      "tradeoff": "Khó dùng khi quyết định cần số cụ thể ngay lập tức",
+      "jobs": [
+        1,
+        4,
+        6
+      ],
+      "colors": [
+        "#07080b",
+        "#e8eaf0",
+        "#7f8798",
+        "#9aa2b3",
+        "#fff"
+      ],
+      "condition": "",
+      "fonts": [
+        "Inter",
+        "Roboto Mono",
+        "Noto Sans SC"
+      ]
+    },
+    {
+      "key": "info/11-beautiful-information",
+      "id": "11",
+      "group": "info",
+      "name": "美丽信息 / Beautiful Information（McCandless式）",
+      "mood": "Cân bằng",
+      "path": "assets/style-specimens/info/11-beautiful-information.jpg",
+      "html": "assets/style-specimens/info/11-beautiful-information.html",
+      "imageSha": "73a93f348f33095f564f5e3d52f90b7c294ef8e1",
+      "htmlSha": "a934c9da2044e6138028d5a0b374e8700dca3820",
+      "en": "Beautiful Information",
+      "vi": "Thông tin giàu tính thị giác",
+      "recognition": "Kích thước và mảng màu làm dữ liệu nổi bật",
+      "layout": "Tổ chức các khối theo độ lớn, dán nhãn trực tiếp",
+      "tradeoff": "So sánh diện tích có thể khó hơn so với chiều dài",
+      "jobs": [
+        1,
+        4,
+        7
+      ],
+      "colors": [
+        "#fbf9f4",
+        "#1c2b33",
+        "#5a6b73",
+        "#4b5a62"
+      ],
+      "condition": "",
+      "fonts": [
+        "Nunito Sans",
+        "Noto Sans SC"
+      ]
+    },
+    {
+      "key": "info/12-open-research-data",
+      "id": "12",
+      "group": "info",
+      "name": "学术开放数据 / Open Research Data（Our World in Data式）",
+      "mood": "Cân bằng",
+      "path": "assets/style-specimens/info/12-open-research-data.jpg",
+      "html": "assets/style-specimens/info/12-open-research-data.html",
+      "imageSha": "19d9c77c6f2c92459e1bde1d3406a98ce7493c5d",
+      "htmlSha": "63347cb250284a10ed140acf3c2dccfd4b14731f",
+      "en": "Open Research Data",
+      "vi": "Dữ liệu nghiên cứu mở",
+      "recognition": "Chữ chức năng và biểu đồ có nguồn rõ",
+      "layout": "Đặt tiêu đề giải thích, trục đầy đủ và chú giải dưới hình",
+      "tradeoff": "Đòi hỏi dữ liệu gốc đủ sạch và nêu đơn vị thống nhất",
+      "jobs": [
+        0,
+        4,
+        6
+      ],
+      "colors": [
+        "#fff",
+        "#5b5b5b",
+        "#a2559c",
+        "#4e4e4e",
+        "#6e6e6e",
+        "#dadada"
+      ],
+      "condition": "",
+      "fonts": [
+        "Playfair Display",
+        "Lato",
+        "Noto Serif SC",
+        "Noto Sans SC"
+      ]
+    },
+    {
+      "key": "info/13-speculative-tech-diagram",
+      "id": "13",
+      "group": "info",
+      "name": "东方思辨科技图 / Speculative Tech Diagram（Takram式）",
+      "mood": "Cân bằng",
+      "path": "assets/style-specimens/info/13-speculative-tech-diagram.jpg",
+      "html": "assets/style-specimens/info/13-speculative-tech-diagram.html",
+      "imageSha": "d0c714cc9493b92193985915776fd5326e726335",
+      "htmlSha": "e7f649d59959e62dd52beb4501eb228e016e82dc",
+      "en": "Speculative Tech Diagram",
+      "vi": "Sơ đồ công nghệ suy tưởng",
+      "recognition": "Nét kỹ thuật, chỉ dẫn nhỏ và khoảng trống",
+      "layout": "Bố trí hình cơ chế cùng nhánh ghi chú",
+      "tradeoff": "Đánh dấu phần giả định khi bản vẽ mang tính ý niệm",
+      "jobs": [
+        1,
+        4,
+        5
+      ],
+      "colors": [
+        "#e8e3d6",
+        "#4a4a44",
+        "#6d6b60",
+        "#3b3b36",
+        "#55544c",
+        "#5c5b52"
+      ],
+      "condition": "",
+      "fonts": [
+        "Inter",
+        "Cormorant Garamond",
+        "Noto Serif SC",
+        "Noto Sans SC"
+      ]
+    },
+    {
+      "key": "info/14-pictogram-system",
+      "id": "14",
+      "group": "info",
+      "name": "系统图标化图解 / Pictogram System（Otl Aicher式）",
+      "mood": "Cân bằng",
+      "path": "assets/style-specimens/info/14-pictogram-system.jpg",
+      "html": "assets/style-specimens/info/14-pictogram-system.html",
+      "imageSha": "1c692dfd40ec4957f5604164859247fc76f5b23a",
+      "htmlSha": "d59c2d35fcc78ae1c04feeaed2f82102adc2695d",
+      "en": "Pictogram System",
+      "vi": "Hệ thống biểu tượng đồ họa",
+      "recognition": "Hình ký hiệu đồng nhất về kích thước nét",
+      "layout": "Đặt biểu tượng trên lưới, dùng nhãn ngắn theo nhóm",
+      "tradeoff": "Nghĩa ký hiệu có thể khác theo văn hóa, nên kiểm tra với người đọc",
+      "jobs": [
+        0,
+        4,
+        7
+      ],
+      "colors": [
+        "#eef1f2",
+        "#111",
+        "#444",
+        "#7fb5da",
+        "#1d1d1d",
+        "#97c46f"
+      ],
+      "condition": "",
+      "fonts": [
+        "Jost",
+        "Noto Sans SC"
+      ]
+    },
+    {
+      "key": "info/15-small-multiples",
+      "id": "15",
+      "group": "info",
+      "name": "Tufte小倍数矩阵 / Small Multiples",
+      "mood": "Tĩnh",
+      "path": "assets/style-specimens/info/15-small-multiples.jpg",
+      "html": "assets/style-specimens/info/15-small-multiples.html",
+      "imageSha": "42809370cd1b347292f53e94d70f8ff6deca0786",
+      "htmlSha": "3c9f67ab3cb6b6a8920f1b6de41d35b88aa99d17",
+      "en": "Small Multiples",
+      "vi": "Ma trận biểu đồ đồng dạng",
+      "recognition": "Mỗi khung lặp một dạng biểu đồ với cùng hệ trục",
+      "layout": "Xếp lưới để di chuyển mắt giữa các đối tượng",
+      "tradeoff": "Nếu dùng trục khác nhau cần ghi rõ để tránh so sánh sai",
+      "jobs": [
+        3,
+        4,
+        6
+      ],
+      "colors": [
+        "#fff",
+        "#111",
+        "#444",
+        "#c8312b"
+      ],
+      "condition": "",
+      "fonts": [
+        "Source Serif 4",
+        "Inter",
+        "Noto Serif SC",
+        "Noto Sans SC"
+      ]
+    },
+    {
+      "key": "info/16-topological-transit-map",
+      "id": "16",
+      "group": "info",
+      "name": "拓扑简化路网图 / Topological Transit Map（Beck/Vignelli式）",
+      "mood": "Tĩnh",
+      "path": "assets/style-specimens/info/16-topological-transit-map.jpg",
+      "html": "assets/style-specimens/info/16-topological-transit-map.html",
+      "imageSha": "440161fd77ed4e7f51a1b36c555eed34b84d7a2e",
+      "htmlSha": "f3d9f2ecc19b8748bbec3c1ee38070c704c8550a",
+      "en": "Topological Transit Map",
+      "vi": "Bản đồ tuyến theo cấu trúc kết nối",
+      "recognition": "Nét tuyến, ga và màu phân nhánh",
+      "layout": "Giảm địa lý về quan hệ kết nối, giữ thứ tự điểm dừng",
+      "tradeoff": "Không dùng để suy ra khoảng cách hoặc hướng đi chính xác",
+      "jobs": [
+        0,
+        4,
+        5
+      ],
+      "colors": [
+        "#fff",
+        "#111",
+        "#444",
+        "#555"
+      ],
+      "condition": "",
+      "fonts": [
+        "Jost",
+        "Noto Sans SC"
+      ]
+    },
+    {
+      "key": "info/17-ma-emptiness",
+      "id": "17",
+      "group": "info",
+      "name": "白之留白信息图 / Ma & Emptiness（原研哉式）",
+      "mood": "Tĩnh",
+      "path": "assets/style-specimens/info/17-ma-emptiness.jpg",
+      "html": "assets/style-specimens/info/17-ma-emptiness.html",
+      "imageSha": "0035840a277a89568cf42d14e898bbd7b90b73bb",
+      "htmlSha": "59344e672d5658ebdb428d83c10f744ca1ab460e",
+      "en": "Ma & Emptiness",
+      "vi": "Khoảng rỗng và nhịp nghỉ",
+      "recognition": "Chữ nhỏ tiết chế và một hình đơn trên nền thoáng",
+      "layout": "Dùng khoảng trống như phần của bố cục",
+      "tradeoff": "Khó dùng khi bắt buộc thể hiện nhiều biến trong một khung",
+      "jobs": [
+        0,
+        4,
+        7
+      ],
+      "colors": [
+        "#f7f5ef",
+        "#2b2a28",
+        "#6b6861",
+        "#8a867d",
+        "#4a4843"
+      ],
+      "condition": "",
+      "fonts": [
+        "Noto Serif SC",
+        "Inter"
+      ]
+    },
+    {
+      "key": "info/18-bookcraft-data",
+      "id": "18",
+      "group": "info",
+      "name": "书籍级信息排印 / Bookcraft Data（Irma Boom式）",
+      "mood": "Tĩnh",
+      "path": "assets/style-specimens/info/18-bookcraft-data.jpg",
+      "html": "assets/style-specimens/info/18-bookcraft-data.html",
+      "imageSha": "3aa6f58a409ddd955db2dc2a998f8f3d49881af6",
+      "htmlSha": "0c403204e234eb199de28ca64cd3940429780c1f",
+      "en": "Bookcraft Data",
+      "vi": "Dữ liệu dàn như sách",
+      "recognition": "Chữ biên tập, số và chú giải như ấn phẩm",
+      "layout": "Dùng hệ lề, lưới và nhịp trang như sách",
+      "tradeoff": "Nhãn nhỏ cần chuyển sang kiểu đọc nhanh nếu dùng trên điện thoại",
+      "jobs": [
+        4,
+        6
+      ],
+      "colors": [
+        "#eee5d0",
+        "#1c1a17",
+        "#d5361d",
+        "#4a463e"
+      ],
+      "condition": "",
+      "fonts": [
+        "Fraunces",
+        "EB Garamond",
+        "Archivo",
+        "Noto Serif SC"
+      ]
+    },
+    {
+      "key": "info/19-scientific-figure-plate",
+      "id": "19",
+      "group": "info",
+      "name": "科学期刊图版 / Scientific Figure Plate",
+      "mood": "Tĩnh",
+      "path": "assets/style-specimens/info/19-scientific-figure-plate.jpg",
+      "html": "assets/style-specimens/info/19-scientific-figure-plate.html",
+      "imageSha": "179b28c349d67900094c85fca0849189a5d9f5ce",
+      "htmlSha": "ac979a7c8e4616ad5bc21d68f12b54464b2a0dbe",
+      "en": "Scientific Figure Plate",
+      "vi": "Bảng hình khoa học",
+      "recognition": "Nhãn panel, đơn vị và thang đo rõ",
+      "layout": "Sắp ảnh hoặc đồ thị thành panel có thứ tự",
+      "tradeoff": "Cần giữ biểu đồ đủ lớn để đọc chú thích và số trục",
+      "jobs": [
+        0,
+        4,
+        6
+      ],
+      "colors": [
+        "#fff",
+        "#111"
+      ],
+      "condition": "",
+      "fonts": [
+        "Source Sans 3",
+        "Roboto Mono",
+        "Noto Sans SC"
+      ]
+    },
+    {
+      "key": "info/20-swiss-grid-report",
+      "id": "20",
+      "group": "info",
+      "name": "瑞士网格年报 / Swiss Grid Report（Müller-Brockmann式）",
+      "mood": "Tĩnh",
+      "path": "assets/style-specimens/info/20-swiss-grid-report.jpg",
+      "html": "assets/style-specimens/info/20-swiss-grid-report.html",
+      "imageSha": "18e535b1dbc6b191904fcddadcbd0b246bfa3947",
+      "htmlSha": "2cba994048610fc965dc93dcb56b4cc542dbfc60",
+      "en": "Swiss Grid Report",
+      "vi": "Báo cáo lưới Thụy Sĩ",
+      "recognition": "Chữ không chân thẳng, ít màu trang trí",
+      "layout": "Xếp số và biểu đồ trên lưới có khoảng đệm nhất quán",
+      "tradeoff": "Nhịp lưới có thể quá cứng cho câu chuyện giàu hình ảnh",
+      "jobs": [
+        3,
+        4,
+        6
+      ],
+      "colors": [
+        "#fff",
+        "#111",
+        "#e0311f",
+        "#333",
+        "#555"
+      ],
+      "condition": "",
+      "fonts": [
+        "Archivo",
+        "Inter",
+        "Noto Sans SC"
+      ]
+    },
+    {
+      "key": "app/01-hardware-panel",
+      "id": "01",
+      "group": "app",
+      "name": "硬件面板 Hardware Panel（Teenage Engineering式，OP-1 / EP-133 的界面语言）",
+      "mood": "Táo bạo",
+      "path": "assets/style-specimens/app/01-hardware-panel.jpg",
+      "html": "assets/style-specimens/app/01-hardware-panel.html",
+      "imageSha": "66e217d43d651b24bc8dfcc3c0f140e41eda58c3",
+      "htmlSha": "97d1e8f8390dc38b750b78c07ca6599bf7d4a7a7",
+      "en": "Hardware Panel",
+      "vi": "Bảng điều khiển phần cứng",
+      "recognition": "Nhãn đậm ngắn, ký hiệu và nút kiểu thiết bị",
+      "layout": "Tập hợp điều khiển trong các cụm chức năng; ưu tiên công cụ chính",
+      "tradeoff": "Chi tiết mô phỏng nút có thể làm phức tạp việc thao tác",
+      "jobs": [
+        1,
+        5
+      ],
+      "colors": [
+        "#d8d8d4",
+        "#111",
+        "#c6c6c1",
+        "#4b4b48",
+        "#0b0b0b",
+        "#f2f2ee"
+      ],
+      "condition": "",
+      "fonts": [
+        "Space Mono",
+        "Doto",
+        "Noto Sans SC"
+      ]
+    },
+    {
+      "key": "app/02-liquid-glass",
+      "id": "02",
+      "group": "app",
+      "name": "液态玻璃 Liquid Glass（Apple iOS 26 新设计语言）",
+      "mood": "Táo bạo",
+      "path": "assets/style-specimens/app/02-liquid-glass.jpg",
+      "html": "assets/style-specimens/app/02-liquid-glass.html",
+      "imageSha": "5c25a5160a664877e0ec90d10e45b0cc7d613600",
+      "htmlSha": "a21fe9f71cc18ef629d6fa5a808e425fc4172964",
+      "en": "Liquid Glass",
+      "vi": "Kính lỏng",
+      "recognition": "Chữ gọn trên các lớp bề mặt trong mờ",
+      "layout": "Dùng kính ở lớp điều hướng, giữ vùng nội dung đủ tương phản",
+      "tradeoff": "Nền nhiều chi tiết có thể làm chữ và nút khó thấy",
+      "jobs": [
+        2,
+        5
+      ],
+      "colors": [
+        "#fff",
+        "#0f2a63",
+        "#2a56c8",
+        "#18a5c9",
+        "#7be3c6",
+        "#0a1022"
+      ],
+      "condition": "",
+      "fonts": [
+        "Inter",
+        "Noto Sans SC"
+      ]
+    },
+    {
+      "key": "app/03-playful-3d",
+      "id": "03",
+      "group": "app",
+      "name": "玩味3D材质 Playful Tactile（Not Boring系列式，Andy Works）",
+      "mood": "Táo bạo",
+      "path": "assets/style-specimens/app/03-playful-3d.jpg",
+      "html": "assets/style-specimens/app/03-playful-3d.html",
+      "imageSha": "8cdc359051abc2f776a78b50b8472de204579ed3",
+      "htmlSha": "2ade7af0fdc07ceebe76907a28bc0175c1683922",
+      "en": "Playful Tactile",
+      "vi": "Chất liệu vui nhộn có xúc giác",
+      "recognition": "Chữ dày đi với đối tượng có khối và độ nổi",
+      "layout": "Giao một đối tượng chính điều khiển nhịp màn hình",
+      "tradeoff": "Hiệu ứng chất liệu cần tiết chế khi thao tác có tính lặp cao",
+      "jobs": [
+        1,
+        5,
+        7
+      ],
+      "colors": [
+        "#1b1330",
+        "#0c0818",
+        "#4a3d70",
+        "#000",
+        "#fff6e4",
+        "#ffd9a0"
+      ],
+      "condition": "",
+      "fonts": [
+        "Bricolage Grotesque",
+        "Noto Sans SC"
+      ]
+    },
+    {
+      "key": "app/04-friendly-fintech",
+      "id": "04",
+      "group": "app",
+      "name": "友好金融 Friendly Fintech（Monzo式，高饱和品牌色+大圆角）",
+      "mood": "Táo bạo",
+      "path": "assets/style-specimens/app/04-friendly-fintech.jpg",
+      "html": "assets/style-specimens/app/04-friendly-fintech.html",
+      "imageSha": "83618198c085f427d2dc026230ba3687c8ba70ec",
+      "htmlSha": "beea5583fc75ac147fddca6215893c9f804f63c2",
+      "en": "Friendly Fintech",
+      "vi": "Tài chính số thân thiện",
+      "recognition": "Chữ rõ, số dễ đọc và thẻ góc tròn",
+      "layout": "Đưa số dư hoặc hành động chính lên đầu; nhãn luôn kèm màu",
+      "tradeoff": "Nội dung rủi ro và điều khoản cần ưu tiên rõ hơn trang trí",
+      "jobs": [
+        2,
+        5
+      ],
+      "colors": [
+        "#14233c",
+        "#0a1424",
+        "#3b4c6b",
+        "#000",
+        "#ff4f40",
+        "#fff"
+      ],
+      "condition": "",
+      "fonts": [
+        "Figtree",
+        "Noto Sans SC"
+      ]
+    },
+    {
+      "key": "app/05-pro-camera",
+      "id": "05",
+      "group": "app",
+      "name": "专业相机工具 Pro Camera（Halide式，深色+黄色强调+密集刻度）",
+      "mood": "Táo bạo",
+      "path": "assets/style-specimens/app/05-pro-camera.jpg",
+      "html": "assets/style-specimens/app/05-pro-camera.html",
+      "imageSha": "4fc797771d50798857b377778ad96a74204c2d9f",
+      "htmlSha": "8e2b6d410ee0c1759228f95952f6f1c3c4926e8c",
+      "en": "Pro Camera",
+      "vi": "Bảng điều khiển máy ảnh chuyên nghiệp",
+      "recognition": "Chữ nhỏ chuyên dụng, vạch đo và màu nhấn trên nền tối",
+      "layout": "Đặt điều khiển quanh vùng xem để ưu tiên khung hình",
+      "tradeoff": "Mật độ cao cần hướng dẫn cho người mới",
+      "jobs": [
+        5
+      ],
+      "colors": [
+        "#121212",
+        "#ededed",
+        "#000",
+        "#1d1d1d",
+        "#444",
+        "#222"
+      ],
+      "condition": "",
+      "fonts": [
+        "JetBrains Mono",
+        "Noto Sans SC"
+      ]
+    },
+    {
+      "key": "app/06-topo-outdoor",
+      "id": "06",
+      "group": "app",
+      "name": "户外地形工具 Topo Outdoor（Gaia GPS / AllTrails式等高线与轨迹）",
+      "mood": "Cân bằng",
+      "path": "assets/style-specimens/app/06-topo-outdoor.jpg",
+      "html": "assets/style-specimens/app/06-topo-outdoor.html",
+      "imageSha": "1751d739bc807a076736d76b114b6b1f2aa09098",
+      "htmlSha": "b935ab6b23d86a812f3b1b1c237116ef710a3705",
+      "en": "Topo Outdoor",
+      "vi": "Công cụ địa hình ngoài trời",
+      "recognition": "Nhãn địa hình, đường đồng mức và dấu tuyến nổi",
+      "layout": "Dành phần lớn khung cho bản đồ, giữ công cụ gần mép",
+      "tradeoff": "Cần kiểm tra khả năng đọc khi dùng ngoài trời",
+      "jobs": [
+        4,
+        5
+      ],
+      "colors": [
+        "#2f3b2c",
+        "#2a2a22",
+        "#efebda",
+        "#121512",
+        "#4b5547",
+        "#000"
+      ],
+      "condition": "",
+      "fonts": [
+        "Barlow Condensed",
+        "Noto Sans SC"
+      ]
+    },
+    {
+      "key": "app/07-feed-waterfall",
+      "id": "07",
+      "group": "app",
+      "name": "中文内容瀑布流 Feed Waterfall（小红书式双列卡片流）",
+      "mood": "Cân bằng",
+      "path": "assets/style-specimens/app/07-feed-waterfall.jpg",
+      "html": "assets/style-specimens/app/07-feed-waterfall.html",
+      "imageSha": "4d7563409e5cb1cb60b299fc516835b4c4bc5c94",
+      "htmlSha": "3cff14eaf5c7af96807a5c4c0c4c5c2374c51315",
+      "en": "Feed Waterfall",
+      "vi": "Bảng tin thác ảnh",
+      "recognition": "Tiêu đề ngắn đi với thẻ ảnh dọc",
+      "layout": "Sắp hai cột nội dung cho việc khám phá; giữ nhãn và ảnh liên quan",
+      "tradeoff": "Không hợp với luồng bắt buộc đọc theo một thứ tự",
+      "jobs": [
+        2,
+        5,
+        7
+      ],
+      "colors": [
+        "#f0f0f2",
+        "#222",
+        "#fff",
+        "#1a1a1c",
+        "#555",
+        "#000"
+      ],
+      "condition": "",
+      "fonts": [
+        "Noto Sans SC"
+      ]
+    },
+    {
+      "key": "app/08-command-palette",
+      "id": "08",
+      "group": "app",
+      "name": "键盘优先命令面板 Command Palette（Raycast式）",
+      "mood": "Cân bằng",
+      "path": "assets/style-specimens/app/08-command-palette.jpg",
+      "html": "assets/style-specimens/app/08-command-palette.html",
+      "imageSha": "3558bef40b288ff4916f4ee3199cb35cd6fdb5fb",
+      "htmlSha": "a85024fdbd5b5d275cf338424c560bcd0a7860fc",
+      "en": "Command Palette",
+      "vi": "Bảng lệnh ưu tiên bàn phím",
+      "recognition": "Chữ gọn và nhãn phím tắt độ rộng cố định",
+      "layout": "Đặt ô tìm tập trung trên danh sách lệnh",
+      "tradeoff": "Cần cách thao tác bằng chạm nếu dùng trên điện thoại",
+      "jobs": [
+        2,
+        5
+      ],
+      "colors": [
+        "#07080a",
+        "#e8eaec",
+        "#0d0e10",
+        "#2a2d30",
+        "#000",
+        "#26292c"
+      ],
+      "condition": "",
+      "fonts": [
+        "Inter",
+        "JetBrains Mono",
+        "Noto Sans SC"
+      ]
+    },
+    {
+      "key": "app/09-health-color-code",
+      "id": "09",
+      "group": "app",
+      "name": "健康数据颜色编码 Health Color-Code（Apple 健康 / Oura式）",
+      "mood": "Cân bằng",
+      "path": "assets/style-specimens/app/09-health-color-code.jpg",
+      "html": "assets/style-specimens/app/09-health-color-code.html",
+      "imageSha": "b6e8917f163bd41490fc491245080f148b145b14",
+      "htmlSha": "2dade3b128a3785ffb0651e662fb169f66d8f87e",
+      "en": "Health Color-Code",
+      "vi": "Mã màu cho dữ liệu sức khỏe",
+      "recognition": "Chữ số rõ, màu đi với từng nhóm chỉ số",
+      "layout": "Nhóm theo chỉ số, kèm xu hướng và chú thích ý nghĩa",
+      "tradeoff": "Màu cần có nhãn, dấu hoặc hình để tránh đọc sai",
+      "jobs": [
+        4,
+        5
+      ],
+      "colors": [
+        "#0a0a0c",
+        "#fff",
+        "#000",
+        "#17181b",
+        "#3a3c42",
+        "#1d1f22"
+      ],
+      "condition": "",
+      "fonts": [
+        "Inter",
+        "Noto Sans SC"
+      ]
+    },
+    {
+      "key": "app/10-native-polish",
+      "id": "10",
+      "group": "app",
+      "name": "原生精修 Native Polish（Things 3式，Cultured Code）",
+      "mood": "Tĩnh",
+      "path": "assets/style-specimens/app/10-native-polish.jpg",
+      "html": "assets/style-specimens/app/10-native-polish.html",
+      "imageSha": "e72a0ee8048aa8051bbc67b1c0ba4a752eb81999",
+      "htmlSha": "7972002aab7ec5d3fff3d077b0dd68f01a5e143a",
+      "en": "Native Polish",
+      "vi": "Giao diện gốc tinh chỉnh",
+      "recognition": "Chữ hệ thống tinh gọn và nhịp đệm đều",
+      "layout": "Dùng danh sách và điều hướng quen thuộc của nền tảng",
+      "tradeoff": "Cần điểm nhận diện riêng nếu mục tiêu là khác biệt thương hiệu",
+      "jobs": [
+        2,
+        5
+      ],
+      "colors": [
+        "#e4e7ec",
+        "#1d1d1f",
+        "#fff",
+        "#17181b",
+        "#43454c",
+        "#000"
+      ],
+      "condition": "",
+      "fonts": [
+        "Inter",
+        "Noto Sans SC"
+      ]
+    },
+    {
+      "key": "app/11-gentle-encouraging",
+      "id": "11",
+      "group": "app",
+      "name": "柔和鼓励式 Gentle Encouragement（Gentler Streak式，暗色变体）",
+      "mood": "Tĩnh",
+      "path": "assets/style-specimens/app/11-gentle-encouraging.jpg",
+      "html": "assets/style-specimens/app/11-gentle-encouraging.html",
+      "imageSha": "74bfa7503e8325dce4762f024f65a4f4b7998cfe",
+      "htmlSha": "65dadf4c961f5a41e1794b3d0a75fa4111c85b92",
+      "en": "Gentle Encouragement",
+      "vi": "Khích lệ nhẹ nhàng",
+      "recognition": "Chữ mềm, chỉ báo màu dịu và thông điệp tích cực",
+      "layout": "Tập trung vào trạng thái hiện tại và một bước tiếp theo",
+      "tradeoff": "Không để lời khích lệ thay cho cảnh báo cần xử lý",
+      "jobs": [
+        0,
+        5
+      ],
+      "colors": [
+        "#1a2338",
+        "#202c4a",
+        "#2b3555",
+        "#eaf0ff",
+        "#18213a",
+        "#1d2845"
+      ],
+      "condition": "",
+      "fonts": [
+        "Nunito",
+        "Noto Sans SC"
+      ]
+    },
+    {
+      "key": "app/12-editorial-reader",
+      "id": "12",
+      "group": "app",
+      "name": "编辑式阅读 Editorial Reader（Matter / Readwise Reader式）",
+      "mood": "Tĩnh",
+      "path": "assets/style-specimens/app/12-editorial-reader.jpg",
+      "html": "assets/style-specimens/app/12-editorial-reader.html",
+      "imageSha": "a057b5904a290d69c5c5183df6003bcc79f8316b",
+      "htmlSha": "1925329a51bd47e15e63d57a53b1e942b4c153f4",
+      "en": "Editorial Reader",
+      "vi": "Trình đọc kiểu biên tập",
+      "recognition": "Tiêu đề và thân bài có nhịp đọc, lề rộng",
+      "layout": "Cột đọc chính, đẩy điều khiển ra ngoài vùng chữ",
+      "tradeoff": "Ít hợp khi người dùng phải theo dõi và thao tác nhiều thứ đồng thời",
+      "jobs": [
+        0,
+        5,
+        6
+      ],
+      "colors": [
+        "#ddd6c8",
+        "#26221c",
+        "#fbf8f1",
+        "#1c1b19",
+        "#55524b",
+        "#000"
+      ],
+      "condition": "",
+      "fonts": [
+        "Literata",
+        "Noto Serif SC",
+        "Inter"
+      ]
+    },
+    {
+      "key": "east/01-lu-jingren-bookcraft",
+      "id": "01",
+      "group": "east",
+      "name": "吕敬人书籍设计 Lü Jingren Bookcraft",
+      "mood": "Tĩnh",
+      "path": "assets/style-specimens/east/01-lu-jingren-bookcraft.jpg",
+      "html": "assets/style-specimens/east/01-lu-jingren-bookcraft.html",
+      "imageSha": "380aed2534cd89a48f95b3fc84cceccc0dc3ada7",
+      "htmlSha": "6d2d6491d5a0c83b37a2f18d826b4f95c5221f17",
+      "en": "Lü Jingren Bookcraft",
+      "vi": "Nghệ thuật dàn sách Lữ Kính Nhân",
+      "recognition": "Chữ và ghi chú có phân cấp như sách thủ công",
+      "layout": "Dùng lề và ghi chú cạnh trang, tạo nhịp lật rõ",
+      "tradeoff": "Khi chuyển sang tiếng Việt cần giữ trục đọc tự nhiên",
+      "jobs": [
+        0,
+        3,
+        6
+      ],
+      "colors": [
+        "#d9d2c3",
+        "#26221d",
+        "#f4efe4",
+        "#e6dfce",
+        "#b2301f",
+        "#5c544a"
+      ],
+      "condition": "",
+      "fonts": [
+        "Noto Serif SC",
+        "Noto Sans SC"
+      ]
+    },
+    {
+      "key": "east/02-song-block-print",
+      "id": "02",
+      "group": "east",
+      "name": "宋刻本版式 Song Block-Print Leaf",
+      "mood": "Tĩnh",
+      "path": "assets/style-specimens/east/02-song-block-print.jpg",
+      "html": "assets/style-specimens/east/02-song-block-print.html",
+      "imageSha": "e90742f05237a414b496db0c8f4389337f513cc3",
+      "htmlSha": "2f748563ff6085a32fb3760fbedcd75b668d591b",
+      "en": "Song Block-Print Leaf",
+      "vi": "Trang khắc in thời Tống",
+      "recognition": "Nét chữ như in khắc, màu mực và chất giấy",
+      "layout": "Khung trang rõ, lề thoáng, có thể dùng cột đứng như điểm nhấn",
+      "tradeoff": "Đặt nội dung chính theo chiều đọc tiếng Việt",
+      "jobs": [
+        0,
+        4,
+        6
+      ],
+      "colors": [
+        "#e4d6b0",
+        "#1f1b16",
+        "#ede0bc",
+        "#b3261e",
+        "#6b5a36"
+      ],
+      "condition": "",
+      "fonts": [
+        "Noto Serif TC",
+        "Noto Serif SC",
+        "Noto Sans SC"
+      ]
+    },
+    {
+      "key": "east/03-republic-book-jacket",
+      "id": "03",
+      "group": "east",
+      "name": "民国书衣 Republic-Era Book Jacket",
+      "mood": "Cân bằng",
+      "path": "assets/style-specimens/east/03-republic-book-jacket.jpg",
+      "html": "assets/style-specimens/east/03-republic-book-jacket.html",
+      "imageSha": "349e3adf6da1bcfbbc09e5d4686e61c549f76f27",
+      "htmlSha": "150694186537f8bb42a7eb9dc205f8ab54d49904",
+      "en": "Republic-Era Book Jacket",
+      "vi": "Bìa sách thời Dân Quốc",
+      "recognition": "Kiểu chữ cổ điển trên nền giấy và viền khung",
+      "layout": "Dùng khung bìa và ô đề tên với mảng đồ họa tiết chế",
+      "tradeoff": "Dễ tạo sai niên đại nếu trộn họa tiết không cùng ngữ cảnh",
+      "jobs": [
+        1,
+        6,
+        7
+      ],
+      "colors": [
+        "#bdb6a6",
+        "#1e1b17",
+        "#cfc3a0",
+        "#efe8d3",
+        "#4b4338",
+        "#b02a1c"
+      ],
+      "condition": "Mẫu HTML dẫn tới font LXGW WenKai (OFL 1.1). Atlas dùng ảnh tĩnh.",
+      "fonts": [
+        "Ma Shan Zheng",
+        "Noto Serif SC"
+      ]
+    },
+    {
+      "key": "east/04-shanghai-deco-calendar",
+      "id": "04",
+      "group": "east",
+      "name": "上海摩登装饰艺术 Shanghai Moderne Deco",
+      "mood": "Táo bạo",
+      "path": "assets/style-specimens/east/04-shanghai-deco-calendar.jpg",
+      "html": "assets/style-specimens/east/04-shanghai-deco-calendar.html",
+      "imageSha": "be0ef8461a303b8f4e5a6520379f1af329e3286d",
+      "htmlSha": "531b96ca1ccb34f9a06d29aa9a0a9f6869b6b0d2",
+      "en": "Shanghai Moderne Deco",
+      "vi": "Art Deco Thượng Hải",
+      "recognition": "Chữ trình bày kiểu áp phích, hình trang trí cân trục",
+      "layout": "Dùng khung đối xứng và họa tiết hình học lặp",
+      "tradeoff": "Đường viền trang trí cạnh chữ có thể giảm độ đọc",
+      "jobs": [
+        1,
+        3,
+        7
+      ],
+      "colors": [
+        "#17352f",
+        "#f2e3be",
+        "#ebd9ae",
+        "#c9a24a",
+        "#9e2a1d",
+        "#e6be5b"
+      ],
+      "condition": "",
+      "fonts": [
+        "ZCOOL XiaoWei",
+        "Noto Serif SC",
+        "Noto Sans SC"
+      ]
+    },
+    {
+      "key": "east/05-hanzi-experimental-poster",
+      "id": "05",
+      "group": "east",
+      "name": "中文实验字体海报 Experimental Hanzi Poster",
+      "mood": "Táo bạo",
+      "path": "assets/style-specimens/east/05-hanzi-experimental-poster.jpg",
+      "html": "assets/style-specimens/east/05-hanzi-experimental-poster.html",
+      "imageSha": "ed036fc6a36953dbaf36a1e4cb1ff50fc6479212",
+      "htmlSha": "e7841ff479d8f22a266894fd5a0cba29d30e49c0",
+      "en": "Experimental Hanzi Poster",
+      "vi": "Áp phích Hán tự thử nghiệm",
+      "recognition": "Một ký tự hoặc nét chữ trở thành hình",
+      "layout": "Phóng lớn chữ, cắt, dịch lớp rồi giữ phần đọc riêng",
+      "tradeoff": "Tiếng Việt cần giữ dấu và hình dạng từ để đọc được",
+      "jobs": [
+        1,
+        7
+      ],
+      "colors": [
+        "#efebe1",
+        "#0e0e0e",
+        "#555",
+        "#e4351e",
+        "#222"
+      ],
+      "condition": "",
+      "fonts": [
+        "Noto Sans SC",
+        "Noto Serif SC"
+      ]
+    },
+    {
+      "key": "east/06-hk-street-signs",
+      "id": "06",
+      "group": "east",
+      "name": "香港街招与招牌 Hong Kong Street Signs",
+      "mood": "Táo bạo",
+      "path": "assets/style-specimens/east/06-hk-street-signs.jpg",
+      "html": "assets/style-specimens/east/06-hk-street-signs.html",
+      "imageSha": "e4fa23549f94da7b47f4f50b1febb0e3454733a3",
+      "htmlSha": "9ce835ffd622787733701f52fcf6a1bdc9b6f449",
+      "en": "Hong Kong Street Signs",
+      "vi": "Biển hiệu phố Hồng Kông",
+      "recognition": "Chữ đậm, nhiều bảng hiệu và màu tương phản",
+      "layout": "Xếp các biển như nhịp phố, ưu tiên một biển trung tâm",
+      "tradeoff": "Mật độ cao không hợp khi thông tin bắt buộc cần đọc nhanh",
+      "jobs": [
+        1,
+        2,
+        7
+      ],
+      "colors": [
+        "#0c0d16",
+        "#171826",
+        "#d5201a",
+        "#fff1c9",
+        "#fff6da",
+        "#6d0f0b"
+      ],
+      "condition": "",
+      "fonts": [
+        "Noto Sans TC",
+        "Noto Serif TC",
+        "Archivo Black"
+      ]
+    },
+    {
+      "key": "east/07-traditional-colors-solar-terms",
+      "id": "07",
+      "group": "east",
+      "name": "中国传统色·节气色谱 Solar-Term Palette",
+      "mood": "Cân bằng",
+      "path": "assets/style-specimens/east/07-traditional-colors-solar-terms.jpg",
+      "html": "assets/style-specimens/east/07-traditional-colors-solar-terms.html",
+      "imageSha": "9fda948ae7f52d07a578ed2af885201f64a8a983",
+      "htmlSha": "ecc7ea4fdf1d983ce6c1676e44303c2095544976",
+      "en": "Solar-Term Palette",
+      "vi": "Phối màu theo tiết khí",
+      "recognition": "Chữ tinh gọn và bảng màu mang sắc thái mùa",
+      "layout": "Sắp mảng màu theo nhịp chuyển để đọc từ tổng thể đến mẫu nhỏ",
+      "tradeoff": "Giải thích tính mùa vụ khi đối tượng chưa quen bối cảnh",
+      "jobs": [
+        1,
+        4,
+        7
+      ],
+      "colors": [
+        "#f5f0e4",
+        "#26221d",
+        "#4c443a",
+        "#d8411f",
+        "#7a6f60",
+        "#3a342c"
+      ],
+      "condition": "",
+      "fonts": [
+        "Noto Serif SC",
+        "Noto Sans SC"
+      ]
+    },
+    {
+      "key": "east/08-sugiura-info-mandala",
+      "id": "08",
+      "group": "east",
+      "name": "杉浦康平信息曼荼罗 Sugiura Information Mandala",
+      "mood": "Táo bạo",
+      "path": "assets/style-specimens/east/08-sugiura-info-mandala.jpg",
+      "html": "assets/style-specimens/east/08-sugiura-info-mandala.html",
+      "imageSha": "9afd319e5a2f9398035ea9bda1d726d2814e74b1",
+      "htmlSha": "3bfb514104d65463b12e5cd5cd791df19e5b5c7c",
+      "en": "Sugiura Information Mandala",
+      "vi": "Đồ hình thông tin Sugiura",
+      "recognition": "Thông tin dày, mô-típ lặp và chú giải nhiều cấp",
+      "layout": "Dùng trục tâm hoặc vòng đồng tâm với lối giải mã rõ",
+      "tradeoff": "Dễ choáng ngợp khi cần một thông điệp hành động",
+      "jobs": [
+        0,
+        4,
+        6
+      ],
+      "colors": [
+        "#14110e",
+        "#ede6d3",
+        "#d9a93b",
+        "#cfc8b5",
+        "#d8402a",
+        "#8f897a"
+      ],
+      "condition": "",
+      "fonts": [
+        "Noto Serif SC",
+        "Noto Sans SC"
+      ]
+    },
+    {
+      "key": "east/09-tanaka-geometric-poster",
+      "id": "09",
+      "group": "east",
+      "name": "田中一光几何平面构成 Ikko Tanaka Geometric",
+      "mood": "Cân bằng",
+      "path": "assets/style-specimens/east/09-tanaka-geometric-poster.jpg",
+      "html": "assets/style-specimens/east/09-tanaka-geometric-poster.html",
+      "imageSha": "93277bbe3afa33b41935894409967322cc2ad035",
+      "htmlSha": "bb9af5407a5172d6089bd5ef884ed101639c881b",
+      "en": "Ikko Tanaka Geometric",
+      "vi": "Hình học Ikko Tanaka",
+      "recognition": "Khối phẳng lớn tạo hình nhận diện, ít chữ",
+      "layout": "Dựng hình bằng các mảng hình học trên lưới",
+      "tradeoff": "Hình biểu tượng cần giữ nét riêng khi thay màu và chủ đề",
+      "jobs": [
+        1,
+        4,
+        7
+      ],
+      "colors": [
+        "#f1ebdd",
+        "#1a1a1a",
+        "#d9381e"
+      ],
+      "condition": "",
+      "fonts": [
+        "Noto Sans SC",
+        "Noto Serif SC",
+        "Zen Kaku Gothic New"
+      ]
+    },
+    {
+      "key": "east/10-hattori-playful-offset",
+      "id": "10",
+      "group": "east",
+      "name": "服部一成玩味错位 Hattori Playful Offset",
+      "mood": "Táo bạo",
+      "path": "assets/style-specimens/east/10-hattori-playful-offset.jpg",
+      "html": "assets/style-specimens/east/10-hattori-playful-offset.html",
+      "imageSha": "cddc3377fb9b01b9d09056baa89df2cb5a60a6ca",
+      "htmlSha": "3f75de5419c5992519661770442c568c1413cf9c",
+      "en": "Hattori Playful Offset",
+      "vi": "In lệch lớp vui nhộn kiểu Hattori",
+      "recognition": "Chữ lớn và lớp màu lệch tạo hiệu ứng in chồng",
+      "layout": "Dịch lớp có chủ ý, giữ nhãn chính nguyên nét",
+      "tradeoff": "Chữ phụ nhiều sẽ dễ lẫn vào texture",
+      "jobs": [
+        1,
+        7
+      ],
+      "colors": [
+        "#f3efe2",
+        "#111",
+        "#2f7ff2",
+        "#f0553e",
+        "#f2de2b"
+      ],
+      "condition": "",
+      "fonts": [
+        "Noto Sans SC",
+        "ZCOOL KuaiLe",
+        "ZCOOL QingKe HuangYou"
+      ]
+    },
+    {
+      "key": "east/11-sato-minimal-symbol",
+      "id": "11",
+      "group": "east",
+      "name": "佐藤可士和极简符号 Sato Minimal Symbol",
+      "mood": "Cân bằng",
+      "path": "assets/style-specimens/east/11-sato-minimal-symbol.jpg",
+      "html": "assets/style-specimens/east/11-sato-minimal-symbol.html",
+      "imageSha": "15b6487a2f890d710a13438e4ced2bd40aca4721",
+      "htmlSha": "b702564209c26afc5516e2524342f4f62cfef701",
+      "en": "Sato Minimal Symbol",
+      "vi": "Biểu tượng tối giản kiểu Sato",
+      "recognition": "Một dấu hiệu mạnh, chữ phụ ít và khoảng trắng rộng",
+      "layout": "Cho biểu tượng trung tâm, lặp quy tắc trên các điểm chạm",
+      "tradeoff": "Quá ít thông tin khi nhiệm vụ cần giải thích quy trình",
+      "jobs": [
+        1,
+        2,
+        7
+      ],
+      "colors": [
+        "#fff",
+        "#111",
+        "#e60012",
+        "#444",
+        "#0b5fff",
+        "#555"
+      ],
+      "condition": "",
+      "fonts": [
+        "Noto Sans SC",
+        "Archivo"
+      ]
+    },
+    {
+      "key": "east/12-japan-magazine-dense",
+      "id": "12",
+      "group": "east",
+      "name": "日式生活杂志密排 Japanese Lifestyle Magazine Dense",
+      "mood": "Cân bằng",
+      "path": "assets/style-specimens/east/12-japan-magazine-dense.jpg",
+      "html": "assets/style-specimens/east/12-japan-magazine-dense.html",
+      "imageSha": "e9d4f82de1758fb386976735e7a90ffeb569e4fd",
+      "htmlSha": "13899906132de7b2e0fcf8988b7255fef5078013",
+      "en": "Japanese Lifestyle Magazine Dense",
+      "vi": "Tạp chí đời sống Nhật dàn dày",
+      "recognition": "Nhiều cỡ chữ, ảnh nhỏ, chú thích rõ",
+      "layout": "Chia cụm biên tập nhỏ trên lưới giữ thứ tự đọc",
+      "tradeoff": "Cần giảm số cụm khi lên điện thoại",
+      "jobs": [
+        0,
+        6,
+        7
+      ],
+      "colors": [
+        "#fff",
+        "#111",
+        "#ffe600",
+        "#e4261b",
+        "#1a4fd6",
+        "#f7f7f2"
+      ],
+      "condition": "",
+      "fonts": [
+        "Noto Sans SC",
+        "Long Cang",
+        "Archivo Narrow",
+        "Noto Serif SC"
+      ]
+    }
+  ],
+  "held": [
+    {
+      "key": "xhs/01-specimen-journal",
+      "id": "01",
+      "group": "xhs",
+      "name": "标本志 Specimen Journal",
+      "mood": "Cân bằng",
+      "path": "assets/style-specimens/xhs/01-specimen-journal.jpg",
+      "html": "assets/style-specimens/xhs/01-specimen-journal.html",
+      "imageSha": "38636f3307ea147f41a06ee1c4d63f17c2f26422",
+      "htmlSha": "871b040657947915315458eb3f7929bec7c94b8d",
+      "hold": "Bộ hình chim được ghi PolyForm Shield trong Huashu Design. Repo hình chim công bố CC BY 4.0, nhưng dữ liệu hình nhúng không khớp với bản đã đối chiếu từ repo hình chim."
+    },
+    {
+      "key": "xhs/02-sticker-notebook",
+      "id": "02",
+      "group": "xhs",
+      "name": "贴纸本 Product Notebook",
+      "mood": "Cân bằng",
+      "path": "assets/style-specimens/xhs/02-sticker-notebook.jpg",
+      "html": "assets/style-specimens/xhs/02-sticker-notebook.html",
+      "imageSha": "dcc5be8a633ab070552ab86f5056f0ca182db2e1",
+      "htmlSha": "93dac9af47143129efdd37092fbdbe9dbad72f02",
+      "hold": "Bộ hình chim được ghi PolyForm Shield trong Huashu Design. Repo hình chim công bố CC BY 4.0, nhưng dữ liệu hình nhúng không khớp với bản đã đối chiếu từ repo hình chim."
+    },
+    {
+      "key": "xhs/03-index-ink",
+      "id": "03",
+      "group": "xhs",
+      "name": "索引 Index Ink",
+      "mood": "Táo bạo",
+      "path": "assets/style-specimens/xhs/03-index-ink.jpg",
+      "html": "assets/style-specimens/xhs/03-index-ink.html",
+      "imageSha": "380d534390915157e993a15b797a341c9fc48fec",
+      "htmlSha": "96e23d7f1d1aa7cf8246e09b57896564404c7c5e",
+      "hold": "Bộ hình chim được ghi PolyForm Shield trong Huashu Design. Repo hình chim công bố CC BY 4.0, nhưng dữ liệu hình nhúng không khớp với bản đã đối chiếu từ repo hình chim."
+    },
+    {
+      "key": "xhs/04-panorama-strip",
+      "id": "04",
+      "group": "xhs",
+      "name": "长卷 Panorama Strip",
+      "mood": "Táo bạo",
+      "path": "assets/style-specimens/xhs/04-panorama-strip.jpg",
+      "html": "assets/style-specimens/xhs/04-panorama-strip.html",
+      "imageSha": "28a6c5bdcb99de0db16dc0563e7371f0d77778a3",
+      "htmlSha": "aeecd37601777e9a42cfdd321b1202b2f382d848",
+      "hold": "Bộ hình chim được ghi PolyForm Shield trong Huashu Design. Repo hình chim công bố CC BY 4.0, nhưng dữ liệu hình nhúng không khớp với bản đã đối chiếu từ repo hình chim."
+    },
+    {
+      "key": "xhs/05-daily-paper",
+      "id": "05",
+      "group": "xhs",
+      "name": "日报 Daily Paper",
+      "mood": "Cân bằng",
+      "path": "assets/style-specimens/xhs/05-daily-paper.jpg",
+      "html": "assets/style-specimens/xhs/05-daily-paper.html",
+      "imageSha": "3d16faf01d3a1c0347ecce9cf57e36d8391dafd1",
+      "htmlSha": "23c7cac3491db7d1ca1e9e4a900ade5d0759e371",
+      "hold": "Bộ hình chim được ghi PolyForm Shield trong Huashu Design. Repo hình chim công bố CC BY 4.0, nhưng dữ liệu hình nhúng không khớp với bản đã đối chiếu từ repo hình chim."
+    },
+    {
+      "key": "xhs/06-trading-cards",
+      "id": "06",
+      "group": "xhs",
+      "name": "集换卡 Trading Cards",
+      "mood": "Táo bạo",
+      "path": "assets/style-specimens/xhs/06-trading-cards.jpg",
+      "html": "assets/style-specimens/xhs/06-trading-cards.html",
+      "imageSha": "ab499045301df9b283a31fa6a6d122fc6a989bb2",
+      "htmlSha": "ade689464196f1d1d016caa87dc75fe15aab4233",
+      "hold": "Bộ hình chim được ghi PolyForm Shield trong Huashu Design. Repo hình chim công bố CC BY 4.0, nhưng dữ liệu hình nhúng không khớp với bản đã đối chiếu từ repo hình chim."
+    },
+    {
+      "key": "xhs/07-blank-vertical",
+      "id": "07",
+      "group": "xhs",
+      "name": "留白 Blank & Vertical",
+      "mood": "Tĩnh",
+      "path": "assets/style-specimens/xhs/07-blank-vertical.jpg",
+      "html": "assets/style-specimens/xhs/07-blank-vertical.html",
+      "imageSha": "2b544de0d44818af4170c0eb4b278bdfc3809aa9",
+      "htmlSha": "1263ae849fd7ea96511faa583293e5794d53e252",
+      "hold": "Bộ hình chim được ghi PolyForm Shield trong Huashu Design. Repo hình chim công bố CC BY 4.0, nhưng dữ liệu hình nhúng không khớp với bản đã đối chiếu từ repo hình chim."
+    },
+    {
+      "key": "xhs/08-area-infographic",
+      "id": "08",
+      "group": "xhs",
+      "name": "信息图 Area Infographic",
+      "mood": "Cân bằng",
+      "path": "assets/style-specimens/xhs/08-area-infographic.jpg",
+      "html": "assets/style-specimens/xhs/08-area-infographic.html",
+      "imageSha": "34213e4e7a7fbd437f97e0316dfc060bf3cc9aac",
+      "htmlSha": "97a1c3f8365741d1074935b634e4a0d512866d1c",
+      "hold": "Bộ hình chim được ghi PolyForm Shield trong Huashu Design. Repo hình chim công bố CC BY 4.0, nhưng dữ liệu hình nhúng không khớp với bản đã đối chiếu từ repo hình chim."
+    }
+  ],
+  "group": {
+    "web": "Website",
+    "ppt": "Slide thuyết trình",
+    "info": "Infographic",
+    "app": "Giao diện ứng dụng",
+    "east": "Trung Hoa & Đông Á",
+    "xhs": "Xiaohongshu"
+  },
+  "ref": "59065698ad63f87ea1532c126c87f488d4f93fd6",
+  "license": "MIT License\n\nCopyright (c) 2026 alchaincyf (花叔 · 花生)\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+  "fontNotice": "Copyright 2021 The Be Vietnam Pro Project Authors (https://github.com/bettergui/BeVietnamPro),\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is copied below, and is also available with a FAQ at:\nhttp://scripts.sil.org/OFL\n\n\n-----------------------------------------------------------\nSIL OPEN FONT LICENSE Version 1.1 - 26 February 2007\n-----------------------------------------------------------\n\nPREAMBLE\nThe goals of the Open Font License (OFL) are to stimulate worldwide\ndevelopment of collaborative font projects, to support the font creation\nefforts of academic and linguistic communities, and to provide a free and\nopen framework in which fonts may be shared and improved in partnership\nwith others.\n\nThe OFL allows the licensed fonts to be used, studied, modified and\nredistributed freely as long as they are not sold by themselves. The\nfonts, including any derivative works, can be bundled, embedded,\nredistributed and/or sold with any software provided that any reserved\nnames are not used by derivative works. The fonts and derivatives,\nhowever, cannot be released under any other type of license. The\nrequirement for fonts to remain under this license does not apply\nto any document created using the fonts or their derivatives.\n\nDEFINITIONS\n\"Font Software\" refers to the set of files released by the Copyright\nHolder(s) under this license and clearly marked as such. This may\ninclude source files, build scripts and documentation.\n\n\"Reserved Font Name\" refers to any names specified as such after the\ncopyright statement(s).\n\n\"Original Version\" refers to the collection of Font Software components as\ndistributed by the Copyright Holder(s).\n\n\"Modified Version\" refers to any derivative made by adding to, deleting,\nor substituting -- in part or in whole -- any of the components of the\nOriginal Version, by changing formats or by porting the Font Software to a\nnew environment.\n\n\"Author\" refers to any designer, engineer, programmer, technical\nwriter or other person who contributed to the Font Software.\n\nPERMISSION & CONDITIONS\nPermission is hereby granted, free of charge, to any person obtaining\na copy of the Font Software, to use, study, copy, merge, embed, modify,\nredistribute, and sell modified and unmodified copies of the Font\nSoftware, subject to the following conditions:\n\n1) Neither the Font Software nor any of its individual components,\nin Original or Modified Versions, may be sold by itself.\n\n2) Original or Modified Versions of the Font Software may be bundled,\nredistributed and/or sold with any software, provided that each copy\ncontains the above copyright notice and this license. These can be\nincluded either as stand-alone text files, human-readable headers or\nin the appropriate machine-readable metadata fields within text or\nbinary files as long as those fields can be easily viewed by the user.\n\n3) No Modified Version of the Font Software may use the Reserved Font\nName(s) unless explicit written permission is granted by the corresponding\nCopyright Holder. This restriction only applies to the primary font name as\npresented to the users.\n\n4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font\nSoftware shall not be used to promote, endorse or advertise any\nModified Version, except to acknowledge the contribution(s) of the\nCopyright Holder(s) and the Author(s) or with their explicit written\npermission.\n\n5) The Font Software, modified or unmodified, in part or in whole,\nmust be distributed entirely under this license, and must not be\ndistributed under any other license. The requirement for fonts to\nremain under this license does not apply to any document created\nusing the Font Software.\n\nTERMINATION\nThis license becomes null and void if any of the above conditions are\nnot met.\n\nDISCLAIMER\nTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT\nOF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE\nCOPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nINCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL\nDAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM\nOTHER DEALINGS IN THE FONT SOFTWARE.\n",
+  "jobs": [
+    "Hướng dẫn & đào tạo",
+    "Ra mắt & chiến dịch",
+    "Trang đích & giới thiệu",
+    "Thuyết trình & pitching",
+    "Giải thích số liệu & quy trình",
+    "Demo sản phẩm & giao diện",
+    "Báo cáo & tài liệu",
+    "Nội dung mạng xã hội"
+  ]
+}
